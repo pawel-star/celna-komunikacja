@@ -1,240 +1,42 @@
 /* Baza scenariuszy. Każdy wpis: ctx (sytuacja), said (słaba fraza albo słowa drugiej osoby), better (dwie mocniejsze wersje), why (mechanizm). */
 const DATA = {
- "flirt": {
+ "codzien": {
   "fraza": [
    {
-    "ctx": "Odprowadzasz ją po kolacji. Mówi: „Dzięki za miły wieczór”.",
+    "ctx": "Znajomi wychodzą od Was po kolacji. W drzwiach słyszysz: „Dzięki za miły wieczór”.",
     "said": "Nie ma za co.",
     "better": [
-     "Cała przyjemność po mojej stronie.",
-     "Dla takich wieczorów warto wychodzić z domu. Powtórzmy to."
+     "Cała przyjemność po naszej stronie.",
+     "Dla takich wieczorów warto gotować. Powtórzmy to przed świętami."
     ],
     "why": "„Nie ma za co” unieważnia to, co dałeś. Odpowiedź, która przyjmuje podziękowanie, zostawia wrażenie, że wieczór miał dla Ciebie wartość."
    },
    {
-    "ctx": "Dopasowaliście się w aplikacji i piszesz pierwszą wiadomość.",
-    "said": "Pewnie dostajesz setki takich wiadomości, ale spróbuję.",
+    "ctx": "Piszesz do kolegi ze studiów, z którym nie rozmawiałeś od pięciu lat.",
+    "said": "Pewnie mnie już nie pamiętasz, ale spróbuję.",
     "better": [
-     "Na trzecim zdjęciu stoisz z deską na plaży. Hel czy coś dalej?",
-     "Piszesz, że robisz najlepsze pierogi w mieście. Poproszę o dowody."
+     "Cześć, Tomek. Widziałem, że otworzyłeś własną pracownię. Jak Ci się żyje na swoim?",
+     "Znalazłem zdjęcie z naszego wyjazdu w Bieszczady i od razu pomyślałem, żeby się odezwać. Co u Ciebie?"
     ],
-    "why": "Zaczynając od tłumaczenia się, sam ustawiasz się w kolejce. Jedno zdanie o czymś z jej profilu pokazuje, że go przeczytałeś, i daje jej łatwy temat."
+    "why": "Zaczynając od tłumaczenia się, sam umniejszasz powód, dla którego piszesz. Jedno konkretne zdanie pokazuje, że naprawdę o nim pomyślałeś, i daje mu łatwy temat."
    },
    {
-    "ctx": "Pisaliście codziennie, a od dwóch dni nie odpowiedziała na Twoją ostatnią wiadomość.",
-    "said": "Halo, żyjesz? Chyba Cię zanudziłem.",
+    "ctx": "Zaproponowałeś przyjacielowi wspólny wyjazd na narty, a on od trzech dni nie odpisuje.",
+    "said": "Halo, żyjesz? Widzę, że mnie olewasz.",
     "better": [
-     "Minąłem dziś tę piekarnię, o której pisałaś. Miałaś rację co do drożdżówek.",
-     "Jeśli tydzień Cię przejechał, to kawa dalej aktualna. A jeśli wolisz na tym skończyć, też w porządku."
+     "Rezerwację muszę potwierdzić do piątku. Jedziesz z nami czy tym razem odpuszczasz?",
+     "Jeśli tydzień Cię przejechał, to spokojnie. Daj znać do piątku, wtedy potwierdzam nocleg."
     ],
-    "why": "Wyrzut zmusza ją do tłumaczenia się, a lekka wiadomość zostawia otwarte drzwi. Pamiętaj jednak, że jedna taka wiadomość wystarczy, bo dalsza cisza też jest odpowiedzią."
+    "why": "Wyrzut zmusza go do tłumaczenia się. Termin i proste pytanie dają mu łatwą odpowiedź, a Ty wiesz, na czym stoisz."
    },
    {
-    "ctx": "Rano po pierwszej randce piszesz do niej SMS-a.",
-    "said": "Mam nadzieję, że Cię wczoraj nie zanudziłem.",
+    "ctx": "Rano po imprezie u znajomych, na której sporo mówiłeś, piszesz do gospodarzy.",
+    "said": "Mam nadzieję, że Was wczoraj nie zanudziłem.",
     "better": [
-     "Dobrze się wczoraj bawiłem. Do dziś śmieję się z historii o Twoim sąsiedzie.",
-     "Wczoraj było mi z Tobą dobrze i chcę to powtórzyć. Jak wygląda Twój przyszły tydzień?"
+     "Dobrze się wczoraj bawiłem. Do dziś śmieję się z historii o Waszym sąsiedzie.",
+     "Dzięki za wczoraj. Następnym razem zapraszamy my, pasuje Wam pierwsza sobota marca?"
     ],
-    "why": "Takim zdaniem prosisz ją o pocieszenie zamiast powiedzieć, jak Tobie było. Kiedy mówisz wprost, że wieczór Ci się podobał, ona wie, na czym stoi."
-   },
-   {
-    "ctx": "Wchodzisz do baru dziesięć minut po czasie. Ona już siedzi.",
-    "said": "Sorry za spóźnienie.",
-    "better": [
-     "Dzięki, że poczekałaś. Pierwsza kolejka jest moja.",
-     "Dziękuję za cierpliwość. Już jestem cały Twój."
-    ],
-    "why": "Przeprosiny stawiają Cię w roli winnego, podziękowanie docenia ją. Pamiętaj jednak, że przy poważnym spóźnieniu zwykłe „przepraszam” jest na miejscu."
-   },
-   {
-    "ctx": "Pisze Ci wieczorem, że miała fatalny dzień w pracy.",
-    "said": "Nie przejmuj się, będzie dobrze.",
-    "better": [
-     "Brzmi jak dzień do wymazania. Chcesz o tym opowiedzieć, czy wolisz, żebym Cię czymś rozśmieszył?",
-     "Współczuję. Co Cię dziś najbardziej wymęczyło?"
-    ],
-    "why": "„Nie przejmuj się” zamyka temat, zanim ona zdąży cokolwiek powiedzieć. Pytanie pokazuje, że chcesz posłuchać, a nie zbyć sprawę."
-   },
-   {
-    "ctx": "W dniu umówionej randki chcesz potwierdzić spotkanie.",
-    "said": "To co, dzisiaj aktualne, czy coś Ci wypadło?",
-    "better": [
-     "Stolik mam na 19. Do zobaczenia wieczorem.",
-     "Cieszę się na dzisiaj. Będę o 19 przy wejściu."
-    ],
-    "why": "Pytając, czy coś jej wypadło, sam podsuwasz wymówkę i pokazujesz, że spodziewasz się odwołania. Spokojne potwierdzenie mówi, że Ty swoje ustalenia traktujesz poważnie."
-   },
-   {
-    "ctx": "Piszecie od tygodnia i chcesz pierwszy raz porozmawiać z nią przez telefon.",
-    "said": "Nie wiem, czy lubisz gadać przez telefon, ale może kiedyś zadzwonię?",
-    "better": [
-     "Łatwiej mi to opowiedzieć, niż napisać. Zadzwonię o 20, pasuje?",
-     "Chciałbym usłyszeć Twój głos. Masz dziś wieczorem dziesięć minut?"
-    ],
-    "why": "Wątpliwość wypowiedziana na wstępie i „może kiedyś” nie dają jej nic, na co mogłaby odpowiedzieć. Powód i godzina wystarczą, żeby mogła się zgodzić albo zaproponować inną porę."
-   },
-   {
-    "ctx": "Dobrze Wam się rozmawia i chcesz ją zaprosić.",
-    "said": "Może kiedyś gdzieś wyjdziemy, jeśli będziesz miała czas?",
-    "better": [
-     "W czwartek idę na wino na Jeżyce. Chodź ze mną.",
-     "Chcę dokończyć tę rozmowę przy kolacji. Sobota Ci pasuje?"
-    ],
-    "why": "„Może”, „kiedyś” i „gdzieś” zrzucają na nią całą robotę. Konkretny dzień i miejsce pokazują, że wiesz, czego chcesz, a jej łatwiej odpowiedzieć tak albo nie."
-   },
-   {
-    "ctx": "Pisze, że jednak nie da rady w piątek, bo coś jej wypadło.",
-    "said": "Spoko, nic się nie stało, jak coś to daj znać.",
-    "better": [
-     "Szkoda, liczyłem na ten piątek. Wtorek albo środa?",
-     "Rozumiem. Zaproponuj dzień, który Ci pasuje, a ja się dopasuję."
-    ],
-    "why": "„Jak coś to daj znać” brzmi, jakby było Ci wszystko jedno, i zostawia spotkanie w próżni. Pamiętaj jednak, że jeśli odwołuje drugi raz i sama nie proponuje terminu, to grzeczne „nie” i lepiej odpuścić."
-   },
-   {
-    "ctx": "Wesele znajomych. Chcesz poprosić do tańca kobietę, z którą rozmawiałeś przy stole.",
-    "said": "Słabo tańczę, ale może byś zatańczyła?",
-    "better": [
-     "Zatańczysz ze mną?",
-     "Chodź, ta piosenka jest za dobra, żeby ją przesiedzieć."
-    ],
-    "why": "Ostrzeżenie na wstępie każe jej spodziewać się najgorszego, zanim wyjdziecie na parkiet. Krótkie zaproszenie brzmi pewniej niż każde tłumaczenie, a o umiejętnościach i tak przekona się sama."
-   },
-   {
-    "ctx": "Wspólna znajoma przedstawia Was sobie na domówce. Ona podaje rękę i mówi swoje imię.",
-    "said": "Miło mi.",
-    "better": [
-     "Paweł. Marta mówiła, że to Ty wyciągnęłaś ich w zeszłym roku na Rysy. Jak było?",
-     "Paweł. Skąd znasz gospodarzy?"
-    ],
-    "why": "„Miło mi” kończy powitanie i zostawia Was w ciszy. Imię i jedno pytanie od razu dają rozmowie początek."
-   },
-   {
-    "ctx": "Zaczynasz rozmowę w aplikacji albo na imprezie.",
-    "said": "Co tam słychać?",
-    "better": [
-     "Co było najlepszą częścią Twojego tygodnia?",
-     "Wyglądasz na kogoś, kto ma dziś dobrą historię do opowiedzenia."
-    ],
-    "why": "Na „co słychać” da się odpowiedzieć tylko „w porządku”. Pytanie z haczykiem daje jej coś, o czym może opowiedzieć."
-   },
-   {
-    "ctx": "Rozmawiacie od kwadransa na imprezie i nagle zapada cisza.",
-    "said": "No i tak… nie wiem, co jeszcze powiedzieć.",
-    "better": [
-     "Wróćmy do Lizbony. Co Cię tam zatrzymało na całe pół roku?",
-     "Zgubiłem wątek, bo się zasłuchałem. Na czym skończyłaś?"
-    ],
-    "why": "Kiedy nazywasz własną pustkę w głowie, cisza robi się niezręczna dla obojga. Wystarczy wrócić do czegoś, co już powiedziała, bo to pokazuje, że słuchałeś."
-   },
-   {
-    "ctx": "Rozmawiacie chwilę przy barze. Ona uśmiecha się i mówi, że wraca już do znajomych.",
-    "said": "A, okej, sorry, że zawracałem Ci głowę.",
-    "better": [
-     "Jasne. Miło było Cię poznać, baw się dobrze.",
-     "Dzięki za rozmowę. Miłego wieczoru."
-    ],
-    "why": "Przepraszając, umniejszasz rozmowę i zmuszasz ją, żeby Cię pocieszała. Krótkie, pogodne pożegnanie zostawia dobre wrażenie. Pamiętaj jednak, że to grzeczne „nie”, więc nie proś o numer i nie podchodź drugi raz."
-   },
-   {
-    "ctx": "Sobotni targ śniadaniowy. Stoisz obok niej przy stoisku z serami i chcesz zagadać.",
-    "said": "Głupie pytanie, ale wiesz może, co tu jest dobre?",
-    "better": [
-     "Wybierasz jak ktoś, kto wie, co brać. Co polecasz?",
-     "Jestem tu pierwszy raz i trochę się gubię. Od którego sera zacząć?"
-    ],
-    "why": "Nazywając własne pytanie głupim, zachęcasz ją, żeby tak je potraktowała. Zwykłe pytanie zadane bez przepraszania brzmi naturalnie i łatwo na nie odpowiedzieć."
-   },
-   {
-    "ctx": "Powiedziała Ci, że świetnie się z Tobą rozmawia.",
-    "said": "Eee, przesadzasz.",
-    "better": [
-     "Dziękuję, miło to słyszeć.",
-     "Dzięki. Przy Tobie to akurat łatwe."
-    ],
-    "why": "Odbijając komplement, mówisz jej, że źle oceniła. Przyjęcie go jednym zdaniem to najprostszy sygnał pewności siebie."
-   },
-   {
-    "ctx": "Rozmawiacie na imprezie i ona pyta, co lubisz robić po pracy.",
-    "said": "A, nic specjalnego, takie tam.",
-    "better": [
-     "W soboty rano jeżdżę rowerem nad Wartę, zanim miasto wstanie.",
-     "Ostatnio uczę się piec chleb. Trzy zakalce za mną, czwarty dobrze rokuje."
-    ],
-    "why": "„Nic specjalnego” odbiera jej szansę, żeby się czegoś o Tobie dowiedziała. Jeden konkretny obraz, nawet zwyczajny, daje jej o co dopytać."
-   },
-   {
-    "ctx": "Umawiacie się na pierwszą randkę i ona pyta, dokąd pójdziecie.",
-    "said": "Mnie obojętnie, wybierz Ty.",
-    "better": [
-     "Znam małą gruzińską knajpę na Łazarzu. Zarezerwuję stolik na 19.",
-     "Mam dwa pomysły: wino na Śródce albo spacer nad Maltą i kawa. Co wolisz?"
-    ],
-    "why": "„Obojętnie” brzmi jak brak pomysłu i zostawia jej całe planowanie. Gotowa propozycja albo wybór z dwóch pokazuje, że o tym spotkaniu pomyślałeś."
-   },
-   {
-    "ctx": "Pierwsza randka dobiega końca i kelner kładzie rachunek na stole.",
-    "said": "To jak robimy, na pół czy jak?",
-    "better": [
-     "Dzisiaj ja zapraszam.",
-     "Kolacja jest moja. Ty wybierasz, dokąd idziemy na deser."
-    ],
-    "why": "Pytanie zadane nad rachunkiem robi z miłego wieczoru rozliczenie. Pamiętaj jednak, że jeśli ona chce zapłacić za siebie, przyjmij to bez dyskusji."
-   },
-   {
-    "ctx": "Rozmowa się kończy, a Ty chcesz ją jeszcze zobaczyć.",
-    "said": "To może się jeszcze kiedyś zgadamy.",
-    "better": [
-     "Dobrze się z Tobą rozmawia. Daj numer, odezwę się w tygodniu.",
-     "Nie chcę, żeby to była nasza ostatnia rozmowa. Jak Cię znajdę?"
-    ],
-    "why": "Powiedz wprost, o co Ci chodzi, i nazwij następny krok. Ona zdecyduje, a Ty nie zostaniesz z domysłami."
-   },
-   {
-    "ctx": "Na randce opowiadasz dłuższą historię i orientujesz się, że mówisz już od kilku minut.",
-    "said": "Przepraszam, zanudzam Cię swoimi historiami.",
-    "better": [
-     "Dość o mnie. Teraz Ty: jak trafiłaś do Poznania?",
-     "Rozgadałem się, bo dobrze mi się przy Tobie mówi. Twoja kolej."
-    ],
-    "why": "Przepraszając, podpowiadasz jej, że było nudno, i zmuszasz ją do zaprzeczania. Wystarczy oddać jej głos konkretnym pytaniem."
-   },
-   {
-    "ctx": "Koniec drugiej randki. Stoicie pod jej domem i chcesz ją pocałować.",
-    "said": "Mogę Cię pocałować, czy to za wcześnie?",
-    "better": [
-     "Bardzo chcę Cię teraz pocałować.",
-     "Mam ochotę Cię pocałować. Mogę?"
-    ],
-    "why": "Dopisując „czy to za wcześnie”, sam podważasz to, o co pytasz. Powiedz wprost, czego chcesz, i poczekaj na jej reakcję. Pamiętaj jednak, że jeśli się odsuwa albo zmienia temat, to jest odpowiedź i wtedy po prostu ciepło się pożegnaj."
-   },
-   {
-    "ctx": "Na drugiej randce pyta, dlaczego rozpadł się Twój poprzedni związek.",
-    "said": "A, długa historia, nie ma o czym gadać.",
-    "better": [
-     "Byliśmy razem sześć lat i rozeszliśmy się bez wojny. Dziś lepiej wiem, czego szukam.",
-     "Opowiem Ci, ale to temat na dłuższy spacer. Dziś wolę słuchać o Tobie."
-    ],
-    "why": "Zbywając pytanie, sprawiasz wrażenie, że coś ukrywasz. Dwa spokojne zdania albo jasne „opowiem później” pokazują, że masz ten temat poukładany."
-   },
-   {
-    "ctx": "Pyta, czym się zajmujesz.",
-    "said": "Jestem konsultantem sprzedaży.",
-    "better": [
-     "Naprawiam firmom sprzedaż, żeby nie wisiała na jednym człowieku. Brzmi poważnie, ale w praktyce dużo słucham.",
-     "Zawodowo zadaję ludziom niewygodne pytania. Prywatnie staram się tego nie robić przed deserem."
-    ],
-    "why": "Nazwa stanowiska zamyka temat. Jedno zdanie o tym, co robisz naprawdę, plus odrobina dystansu, daje jej punkt zaczepienia."
-   },
-   {
-    "ctx": "Randka trwa w najlepsze i chcesz jej powiedzieć, że dobrze się bawisz.",
-    "said": "Fajnie się z Tobą gada.",
-    "better": [
-     "Od godziny nie spojrzałem na telefon. Rzadko mi się to zdarza.",
-     "Lubię patrzeć, jak się zapalasz, kiedy opowiadasz o swojej pracowni."
-    ],
-    "why": "„Fajnie się gada” słyszał każdy i od każdego. Kiedy mówisz, po czym to poznajesz, ona wie, że mówisz o tym wieczorze i o niej."
+    "why": "Takim zdaniem prosisz o pocieszenie zamiast powiedzieć, jak Tobie było. Kiedy mówisz wprost, że wieczór Ci się podobał, gospodarze wiedzą, że było warto."
    },
    {
     "ctx": "Jesteście razem od kilku lat. Po raz kolejny rzucasz przy kolacji, że przydałby się Wam wyjazd.",
@@ -246,6 +48,42 @@ const DATA = {
     "why": "„Musimy kiedyś” to życzenie, po którym nic się nie dzieje. Termin i miejsce zamieniają je w plan, a ona widzi, że naprawdę Ci zależy."
    },
    {
+    "ctx": "Wchodzisz do restauracji dziesięć minut po czasie. Znajomi już siedzą.",
+    "said": "Sorry za spóźnienie.",
+    "better": [
+     "Dzięki, że poczekaliście. Pierwsza kolejka jest moja.",
+     "Dziękuję za cierpliwość. Co już zamówiliście?"
+    ],
+    "why": "Przeprosiny stawiają Cię w roli winnego, podziękowanie docenia tych, którzy czekali. Pamiętaj jednak, że przy poważnym spóźnieniu zwykłe „przepraszam” jest na miejscu."
+   },
+   {
+    "ctx": "Siostra pisze Ci wieczorem, że miała fatalny dzień w pracy.",
+    "said": "Nie przejmuj się, będzie dobrze.",
+    "better": [
+     "Brzmi jak dzień do wymazania. Chcesz o tym opowiedzieć, czy wolisz, żebym Cię czymś rozśmieszył?",
+     "Współczuję. Co Cię dziś najbardziej wymęczyło?"
+    ],
+    "why": "„Nie przejmuj się” zamyka temat, zanim ona zdąży cokolwiek powiedzieć. Pytanie pokazuje, że chcesz posłuchać, a nie zbyć sprawę."
+   },
+   {
+    "ctx": "W dniu umówionego squasha z kolegą chcesz potwierdzić spotkanie.",
+    "said": "To co, dzisiaj aktualne, czy coś Ci wypadło?",
+    "better": [
+     "Kort mam na 19. Do zobaczenia wieczorem.",
+     "Widzimy się o 19 przy recepcji. Rakietę dla Ciebie biorę."
+    ],
+    "why": "Pytając, czy coś wypadło, sam podsuwasz wymówkę. Potwierdzenie z godziną pokazuje, że Ty na pewno będziesz, i zostawia mu tylko zwykłe „do zobaczenia”."
+   },
+   {
+    "ctx": "Od tygodnia wymieniasz z bratem długie wiadomości o prezencie dla rodziców i nic z tego nie wynika.",
+    "said": "Nie wiem, czy masz czas, ale może kiedyś zadzwonię?",
+    "better": [
+     "Łatwiej to obgadać, niż opisać. Zadzwonię o 20, pasuje?",
+     "Dziesięć minut rozmowy i mamy to z głowy. Dzisiaj wieczorem czy jutro rano?"
+    ],
+    "why": "„Może kiedyś” nie jest propozycją, więc nic po nim nie następuje. Godzina i krótkie uzasadnienie wystarczą, żeby sprawa ruszyła."
+   },
+   {
     "ctx": "Wczoraj w kłótni z partnerką powiedziałeś o kilka słów za dużo. Dziś chcesz to naprawić.",
     "said": "Przepraszam, jeśli Cię uraziłem.",
     "better": [
@@ -255,13 +93,40 @@ const DATA = {
     "why": "Słowo „jeśli” sugeruje, że problemem jest jej wrażliwość, a nie Twoje słowa. Przeprosiny działają dopiero wtedy, gdy nazywasz, za co dokładnie przepraszasz."
    },
    {
-    "ctx": "Chcesz podejść, ale zaczynasz od usprawiedliwienia.",
-    "said": "Nie chcę przeszkadzać, ale…",
+    "ctx": "Dobrze Ci się rozmawia z nowym sąsiadem i chcesz zaprosić go z żoną.",
+    "said": "Może kiedyś do nas wpadniecie, jak będziecie mieli czas?",
     "better": [
-     "Cześć, jestem Paweł. Zauważyłem Cię od wejścia i wolałem podejść, niż się zastanawiać.",
-     "Cześć. Mam do Ciebie jedno pytanie i potem oddaję Cię koleżankom."
+     "W sobotę robimy grilla. Przyjdźcie o 17.",
+     "Chcemy Was lepiej poznać. Kolacja u nas w piątek albo w sobotę, który dzień Wam pasuje?"
     ],
-    "why": "Zaczynając od „nie chcę przeszkadzać”, sam mówisz, że przeszkadzasz. Przedstaw się i powiedz, po co podszedłeś."
+    "why": "„Kiedyś” to formuła grzecznościowa, której nikt nie traktuje jak zaproszenia. Dzień i godzina pokazują, że naprawdę Ci zależy, a odpowiedź sprowadza się do „tak” albo „inny termin”."
+   },
+   {
+    "ctx": "Przyjaciel pisze, że jednak nie da rady w piątek, bo coś mu wypadło.",
+    "said": "Spoko, nic się nie stało, jak coś to daj znać.",
+    "better": [
+     "Szkoda, liczyłem na ten piątek. Wtorek albo środa?",
+     "Rozumiem. Podaj dzień, który Ci pasuje, a ja się dopasuję."
+    ],
+    "why": "„Jak coś to daj znać” przerzuca na niego cały wysiłek i spotkanie zwykle przepada. Możesz powiedzieć, że Ci szkoda, i od razu podać dwa terminy."
+   },
+   {
+    "ctx": "Przeprowadzasz się w sobotę i chcesz poprosić kolegę o pomoc.",
+    "said": "Głupio mi prosić, pewnie masz swoje plany, ale może byś pomógł?",
+    "better": [
+     "Przeprowadzam się w sobotę. Pomożesz mi od 9 do 12? Stawiam obiad.",
+     "Potrzebuję Twojej pomocy przy przeprowadzce. Sobota rano, trzy godziny. Dasz radę?"
+    ],
+    "why": "Kiedy prosisz i z góry przepraszasz, druga osoba musi najpierw Cię uspokajać. Prośba z zakresem i godzinami pozwala uczciwie odpowiedzieć „tak” albo „nie”."
+   },
+   {
+    "ctx": "Wspólna znajoma przedstawia Ci na domówce swoją koleżankę z pracy. Ta podaje rękę i mówi swoje imię.",
+    "said": "Miło mi.",
+    "better": [
+     "Paweł. Marta mówiła, że to Ty wyciągnęłaś ich w zeszłym roku na Rysy. Jak było?",
+     "Paweł. Skąd znasz gospodarzy?"
+    ],
+    "why": "„Miło mi” kończy powitanie i zostawia Was w ciszy. Imię i jedno pytanie dają drugiej osobie coś, od czego łatwo zacząć."
    },
    {
     "ctx": "Wracasz do domu po ciężkim dniu, jesteś milczący, a partnerka pyta, czy wszystko w porządku.",
@@ -273,6 +138,42 @@ const DATA = {
     "why": "Ona widzi, że coś jest nie tak, więc „nic” zostawia ją z domysłami, często na własny temat. Jedno zdanie prawdy i informacja, czego teraz potrzebujesz, uspokajają bardziej niż zapewnienia."
    },
    {
+    "ctx": "Spotykasz na mieście znajomego, którego nie widziałeś od roku.",
+    "said": "Co tam słychać?",
+    "better": [
+     "Ostatnio mówiłeś o budowie domu. Na jakim jesteście etapie?",
+     "Co Cię ostatnio najbardziej zajmuje?"
+    ],
+    "why": "Na „co słychać” ludzie odpowiadają „po staremu” i rozmowa gaśnie. Pytanie o konkretną sprawę pokazuje, że pamiętasz, o czym rozmawialiście."
+   },
+   {
+    "ctx": "Rozmawiasz od kwadransa na imprezie z kimś nowo poznanym i nagle zapada cisza.",
+    "said": "No i tak… nie wiem, co jeszcze powiedzieć.",
+    "better": [
+     "Wróćmy do Lizbony. Co Cię tam zatrzymało na całe pół roku?",
+     "Zgubiłem wątek, bo się zasłuchałem. Na czym skończyliśmy?"
+    ],
+    "why": "Komentowanie ciszy tylko ją wydłuża. Wystarczy wrócić do czegoś, co ta osoba już powiedziała, bo to znak, że słuchałeś."
+   },
+   {
+    "ctx": "Rozmawiasz chwilę z kimś na imprezie. Ta osoba uśmiecha się i mówi, że wraca już do znajomych.",
+    "said": "A, okej, sorry, że zawracałem głowę.",
+    "better": [
+     "Jasne. Miło było Cię poznać, baw się dobrze.",
+     "Dzięki za rozmowę. Miłego wieczoru."
+    ],
+    "why": "Przepraszając za rozmowę, sugerujesz, że była kłopotem. Spokojne pożegnanie zostawia dobre wrażenie i nikogo nie stawia w niezręcznej sytuacji."
+   },
+   {
+    "ctx": "Sobotni targ śniadaniowy. Przy stoisku z serami stoi obok Ciebie kobieta, która wybiera bez wahania, a Ty chcesz poprosić o radę.",
+    "said": "Głupie pytanie, ale wie pani może, co tu jest dobre?",
+    "better": [
+     "Wybiera pani jak ktoś, kto wie, co brać. Co pani poleca?",
+     "Jestem tu pierwszy raz i trochę się gubię. Od którego sera zacząć?"
+    ],
+    "why": "Nazywając własne pytanie głupim, każesz rozmówcy zaprzeczać. Lepiej powiedzieć, czemu pytasz właśnie tę osobę, bo wtedy chętniej pomoże."
+   },
+   {
     "ctx": "Chcesz spędzić piątkowy wieczór z kolegami i mówisz o tym partnerce.",
     "said": "Nie obraź się, ale chyba pójdę w piątek z chłopakami, jeśli nie masz nic przeciwko.",
     "better": [
@@ -280,6 +181,42 @@ const DATA = {
      "W piątek wychodzę z chłopakami. Mamy na ten dzień coś wspólnego, o czym zapomniałem?"
     ],
     "why": "„Nie obraź się” zapowiada coś złego, a „chyba” i „jeśli” brzmią jak prośba o pozwolenie. Powiedz spokojnie, co planujesz, i pokaż, że pamiętasz też o czasie dla Was."
+   },
+   {
+    "ctx": "Znajoma mówi Ci po kolacji, że świetnie się z Tobą rozmawia.",
+    "said": "Eee, przesadzasz.",
+    "better": [
+     "Dziękuję, miło to słyszeć.",
+     "Dzięki. Z Wami to akurat łatwe."
+    ],
+    "why": "Odrzucając komplement, podważasz ocenę osoby, która go powiedziała. Wystarczy przyjąć go jednym zdaniem."
+   },
+   {
+    "ctx": "Na imprezie ktoś nowo poznany pyta, co lubisz robić po pracy.",
+    "said": "A, nic specjalnego, takie tam.",
+    "better": [
+     "W soboty rano jeżdżę rowerem nad Wartę, zanim miasto wstanie.",
+     "Ostatnio uczę się piec chleb. Trzy zakalce za mną, czwarty dobrze rokuje."
+    ],
+    "why": "„Nic specjalnego” zamyka rozmowę i nie daje punktu zaczepienia. Jeden konkretny obraz wystarczy, żeby ktoś mógł o coś dopytać."
+   },
+   {
+    "ctx": "Umawiasz się z przyjaciółmi na sobotę i pada pytanie, dokąd idziecie.",
+    "said": "Mnie obojętnie, wybierzcie Wy.",
+    "better": [
+     "Znam małą gruzińską knajpę na Łazarzu. Zarezerwuję stolik na 19.",
+     "Mam dwa pomysły: wino na Śródce albo spacer nad Maltą i kawa. Co wolicie?"
+    ],
+    "why": "„Obojętnie” brzmi jak brak zdania i zrzuca decyzję na innych. Propozycja albo dwa warianty do wyboru zdejmują z grupy najtrudniejszą część."
+   },
+   {
+    "ctx": "Kolacja z przyjacielem, który miesiąc temu pomógł Ci przy remoncie. Kelner kładzie rachunek na stole.",
+    "said": "To jak robimy, na pół czy jak?",
+    "better": [
+     "Dzisiaj ja zapraszam. To za tamtą sobotę z wiertarką.",
+     "Kolacja jest moja. Ty stawiasz następnym razem."
+    ],
+    "why": "Pytanie o podział robi z rachunku temat do negocjacji. Krótkie „ja zapraszam” z powodem zamyka sprawę i przy okazji dziękuje za pomoc."
    },
    {
     "ctx": "Partnerka wychodzi z sypialni ubrana na wieczorne wyjście i pyta, jak wygląda.",
@@ -291,6 +228,42 @@ const DATA = {
     "why": "Rzucone w biegu „dobrze” mówi jej, że nawet nie spojrzałeś. Pięć sekund uwagi i jedno zdanie znaczą po latach więcej niż na początku."
    },
    {
+    "ctx": "Na weselu dobrze Ci się rozmawiało z kuzynem panny młodej, który też biega. Rozmowa się kończy.",
+    "said": "To może się jeszcze kiedyś zgadamy.",
+    "better": [
+     "Dobrze się z Tobą rozmawia. Daj numer, odezwę się przed poznańskim półmaratonem.",
+     "Szkoda byłoby na tym skończyć. Jak Cię znajdę?"
+    ],
+    "why": "„Kiedyś się zgadamy” oznacza w praktyce, że się nie zgadacie. Prośba o kontakt i powód, żeby się odezwać, zamieniają dobrą rozmowę w znajomość."
+   },
+   {
+    "ctx": "Na kolacji ze znajomymi opowiadasz dłuższą historię i orientujesz się, że mówisz już od kilku minut.",
+    "said": "Przepraszam, zanudzam Was swoimi historiami.",
+    "better": [
+     "Dość o mnie. Teraz Wy: jak było w Gruzji?",
+     "Rozgadałem się. Twoja kolej, Aniu, co z tą przeprowadzką?"
+    ],
+    "why": "Przeprosiny zmuszają resztę do zapewniania, że nie nudzisz. Oddanie głosu konkretnym pytaniem załatwia sprawę bez umniejszania sobie."
+   },
+   {
+    "ctx": "Kolega prosi, żebyś w weekend pomógł mu malować mieszkanie, a Ty masz już zajętą sobotę i niedzielę.",
+    "said": "No nie wiem, zobaczę, może się uda.",
+    "better": [
+     "W ten weekend nie dam rady. Mogę przyjść w środę po pracy na trzy godziny.",
+     "Tym razem nie pomogę, mam zajęte oba dni. Daj znać, jeśli coś zostanie na przyszły tydzień."
+    ],
+    "why": "„Zobaczę” zostawia go bez odpowiedzi i bez planu. Jasna odmowa razem z tym, co możesz dać, jest uczciwsza i pozwala mu poszukać innej pomocy."
+   },
+   {
+    "ctx": "Na rodzinnym obiedzie ciocia pyta, dlaczego odszedłeś z etatu.",
+    "said": "A, długa historia, nie ma o czym gadać.",
+    "better": [
+     "Chciałem sam wybierać, z kim pracuję. Zarabiam nierówno, ale wstaję chętniej.",
+     "Opowiem Ci, ale to temat na dłuższą kawę. Dziś wolę posłuchać, jak było w sanatorium."
+    ],
+    "why": "Zbywając pytanie, sugerujesz, że jest w tym coś do ukrycia. Dwa spokojne zdania albo uczciwe przełożenie tematu zamykają sprawę bez napięcia."
+   },
+   {
     "ctx": "Od kilku tygodni mijacie się z partnerką w biegu i zaczyna Ci to doskwierać.",
     "said": "Ty nigdy nie masz dla mnie czasu.",
     "better": [
@@ -298,242 +271,80 @@ const DATA = {
      "Chcę mieć z Tobą więcej czasu. Co możemy w tym miesiącu zdjąć z kalendarza?"
     ],
     "why": "„Nigdy” to zarzut i ona zacznie się bronić, zamiast Cię usłyszeć. Kiedy mówisz, czego Ci brakuje, i od razu coś proponujesz, rozmawiacie o tym, jak to zmienić."
+   },
+   {
+    "ctx": "Na urodzinach znajomego ktoś pyta, czym się zajmujesz.",
+    "said": "Jestem konsultantem sprzedaży.",
+    "better": [
+     "Naprawiam firmom sprzedaż, żeby nie wisiała na jednym człowieku. Brzmi poważnie, ale w praktyce dużo słucham.",
+     "Zawodowo zadaję ludziom niewygodne pytania. Prywatnie staram się tego nie robić przed deserem."
+    ],
+    "why": "Nazwa stanowiska nic nie mówi komuś spoza branży. Jedno zdanie o tym, co faktycznie robisz, daje rozmówcy coś, o co może dopytać."
+   },
+   {
+    "ctx": "Wieczór z przyjacielem trwa w najlepsze i chcesz mu powiedzieć, że dobrze się bawisz.",
+    "said": "Fajnie się z Tobą gada.",
+    "better": [
+     "Od godziny nie spojrzałem na telefon. Rzadko mi się to zdarza.",
+     "Brakowało mi takich rozmów. Róbmy to raz w miesiącu, pierwszy czwartek?"
+    ],
+    "why": "„Fajnie się gada” pasuje do każdej rozmowy. Konkretny dowód albo propozycja powtórki mówią to samo, tylko wiarygodnie."
+   },
+   {
+    "ctx": "Od roku mijasz tego samego człowieka na basenie. Dziś stoicie obok siebie w szatni i chcesz się wreszcie przedstawić.",
+    "said": "Nie chcę przeszkadzać, ale…",
+    "better": [
+     "Cześć, jestem Paweł. Widujemy się tu od roku i wypada się wreszcie przedstawić.",
+     "Paweł. Pływasz zawsze o szóstej rano, prawda? Podziwiam, mnie się to udaje raz w tygodniu."
+    ],
+    "why": "Zaczynając od usprawiedliwienia, sam nazywasz siebie kłopotem. Imię i jedno zdanie o tym, skąd się znacie, w zupełności wystarczą."
+   },
+   {
+    "ctx": "Sąsiadka z naprzeciwka odebrała za Ciebie paczkę i przyniosła ją wieczorem.",
+    "said": "Dzięki, nie trzeba było.",
+    "better": [
+     "Dziękuję, uratowała mi pani dzień. Czekałem na tę paczkę od tygodnia.",
+     "Bardzo dziękuję. Gdyby pani kiedyś potrzebowała tego samego, proszę dzwonić do nas śmiało."
+    ],
+    "why": "„Nie trzeba było” brzmi tak, jakby przysługa była niepotrzebna. Powiedz, co Ci dała, a ta osoba będzie wiedziała, że jej wysiłek miał sens."
    }
   ],
   "konkret": [
    {
-    "ctx": "Ma nietypowe, wyraźnie nie sieciówkowe kolczyki.",
-    "said": "Ładnie wyglądasz.",
+    "ctx": "Znajomy przyszedł na kolację w marynarce wyraźnie szytej na miarę.",
+    "said": "Dobrze wyglądasz.",
     "better": [
-     "Te kolczyki wyglądają, jakby miały historię. Skąd są?",
-     "Mało kto dobiera biżuterię tak, że widać w tym charakter."
+     "Ta marynarka leży, jakby ją szyto na Tobie. Gdzie ją robiłeś?",
+     "Mało kto dobiera rzeczy tak, że widać w tym charakter."
     ],
-    "why": "„Ładnie wyglądasz” słyszała sto razy. Szczegół, który wybrała sama, mówi jej, że naprawdę patrzysz."
+    "why": "„Dobrze wyglądasz” pasuje do każdego. Szczegół, który ktoś wybrał sam, mówi mu, że naprawdę patrzysz."
    },
    {
-    "ctx": "Aplikacja randkowa. Zamiast listy przymiotników ma w opisie jedno zdanie: „Nie umiem w small talk, umiem w długie śniadania”.",
-    "said": "Fajny opis.",
+    "ctx": "Znajomy wygłosił na weselu brata krótki toast: jedno wspomnienie i jedno życzenie.",
+    "said": "Fajny toast.",
     "better": [
-     "„Umiem w długie śniadania” to najlepsze zdanie, jakie dziś przeczytałem. Co musi być na stole, żeby takie śniadanie się liczyło?",
-     "Po jednym zdaniu w opisie wiem o Tobie więcej niż po dziesięciu zdjęciach. Ktoś tu umie pisać krótko."
+     "Minuta, jedno wspomnienie z dzieciństwa i cała sala miała mokre oczy. Długo to układałeś?",
+     "Opowiedziałeś o bracie jedną historię zamiast listy zalet. Dlatego wszyscy to zapamiętają."
     ],
-    "why": "Cytujesz jej słowa, więc widać, że przeczytałeś profil do końca. Pytanie o szczegół daje jej łatwy początek odpowiedzi."
+    "why": "Nazywasz to, co w toaście zadziałało, więc widać, że słuchałeś. Taka pochwała jest dla mówcy cenniejsza niż ogólne „fajnie”."
    },
    {
-    "ctx": "Aplikacja randkowa. Na jednym zdjęciu siedzi przy kole garncarskim, na innym trzyma krzywy, ręcznie robiony kubek.",
+    "ctx": "Znajoma pokazuje na kolacji krzywy, ręcznie robiony kubek. Od roku chodzi na zajęcia z ceramiki.",
     "said": "Widzę, że masz ciekawe hobby.",
     "better": [
-     "Ten kubek na drugim zdjęciu jest Twojej roboty? Ile poszło do kosza, zanim wyszedł ten?",
+     "Ten kubek jest Twojej roboty? Ile poszło do kosza, zanim wyszedł ten?",
      "Lepisz z gliny, czyli masz cierpliwość do rzeczy, co nie wychodzą od razu. Od czego się to zaczęło?"
     ],
-    "why": "„Ciekawe hobby” pasuje do każdego profilu. Pytanie o nieudane kubki pokazuje, że rozumiesz, ile za tym stoi prób."
+    "why": "„Ciekawe hobby” pasuje do każdego zajęcia. Pytanie o nieudane kubki pokazuje, że rozumiesz, ile za tym stoi prób."
    },
    {
-    "ctx": "Piszecie od kilku dni. Na Twoje pytanie o przeprowadzkę do Gdańska odpowiedziała długą, przemyślaną wiadomością.",
-    "said": "Fajnie się z Tobą pisze.",
+    "ctx": "Zapytałeś kolegę o przeprowadzkę do Gdańska, a on odpowiedział długą, przemyślaną wiadomością.",
+    "said": "Dzięki za info.",
     "better": [
-     "Odpowiedziałaś mi trzema akapitami zamiast „haha”. Doceniam, bo rzadko się to zdarza.",
-     "Po tej historii z Gdańskiem mam jeszcze trzy pytania i wolę je zadać przy kawie. Masz czas w czwartek po pracy?"
+     "Odpisałeś mi trzema akapitami zamiast „jest okej”. Doceniam, bo wiem, że to zajęło czas.",
+     "Po tej historii z Gdańskiem mam jeszcze trzy pytania i wolę je zadać przy piwie. Będziesz w Poznaniu przed świętami?"
     ],
-    "why": "Nazywasz wysiłek, jaki włożyła w odpowiedź, zamiast oceniać rozmowę ogólnie. Druga wersja zamienia zainteresowanie w konkretną propozycję."
-   },
-   {
-    "ctx": "Opowiada o swojej pracy i wyraźnie się ożywia.",
-    "said": "Fajną masz pracę.",
-    "better": [
-     "Zmienia Ci się głos, kiedy o tym mówisz. Widać, że to lubisz.",
-     "Mówisz o tym tak, że mam ochotę zmienić zawód."
-    ],
-    "why": "Doceniasz ją, a nie stanowisko. Obserwacja zachowania jest trudna do podrobienia, więc brzmi szczerze."
-   },
-   {
-    "ctx": "Aplikacja randkowa. W opisie wymienia ulubione książki, a na końcu dopisała jedną, której nie skończyła i się tego nie wstydzi.",
-    "said": "Też lubię czytać.",
-    "better": [
-     "Pierwszy raz widzę profil, gdzie ktoś przyznaje się do porzuconej książki. Rzuciłaś ją z ulgą czy z wyrzutami sumienia?",
-     "Reportaż obok kryminału, czyli czytasz to, co Cię ciekawi, a nie to, co wypada. Co Cię ostatnio trzymało do rana?"
-    ],
-    "why": "„Też lubię” mówi o Tobie, a nie o niej. Zauważony szczegół pokazuje, co Ci się spodobało w jej sposobie myślenia."
-   },
-   {
-    "ctx": "Po kilku dniach pisania dostajesz wiadomość: „Dzięki za rozmowę, ale nie czuję, żeby to było to”.",
-    "said": "Szkoda, wydawałaś się naprawdę fajna.",
-    "better": [
-     "Dzięki, że napisałaś wprost, zamiast zniknąć. Powodzenia.",
-     "Doceniam jasną odpowiedź, mało kto ją daje. Wszystkiego dobrego."
-    ],
-    "why": "Jedyna rzecz, jaką warto tu docenić, to jej uczciwość, i na tym rozmowa się kończy. Ogólny komplement na pożegnanie brzmi jak wyrzut albo próba zmiany jej zdania. Pamiętaj jednak, że po takiej wiadomości nie dopytujesz o powody i nie piszesz drugi raz."
-   },
-   {
-    "ctx": "Aplikacja randkowa. Zamiast odpisać tekstem, nagrała Ci krótką wiadomość głosową.",
-    "said": "Masz ładny głos.",
-    "better": [
-     "Nagrałaś się, zamiast pisać, i już wiem, że śmiejesz się w połowie zdania. Dużo lepsze niż emotki.",
-     "Po tej głosówce rozmowa zrobiła się prawdziwsza. Odważny ruch, odwdzięczę się tym samym."
-    ],
-    "why": "Głos dostała, decyzję o nagraniu podjęła sama. Chwalisz jej ruch i efekt, jaki wywołał, więc łatwiej jej zrobić następny."
-   },
-   {
-    "ctx": "Śmieje się głośno, bez krępowania się.",
-    "said": "Masz ładny uśmiech.",
-    "better": [
-     "Śmiejesz się tak, że stolik obok też się uśmiecha.",
-     "Lubię, że śmiejesz się całą sobą, a nie pół gębkiem."
-    ],
-    "why": "Komplement o tym, jak coś robi, jest mocniejszy niż o tym, jak wygląda. Wygląd dostała, sposób bycia jest jej."
-   },
-   {
-    "ctx": "Bar. Stoi obok Ciebie i wypytuje barmana o gin tak, że widać, że się zna.",
-    "said": "Widzę, że znasz się na drinkach.",
-    "better": [
-     "Zadałaś barmanowi takie pytanie, że aż się wyprostował. Co mi polecisz, skoro wiesz, co tu jest dobre?",
-     "Zamawiasz bez patrzenia w kartę. Lubię ludzi, co wiedzą, czego chcą, nawet jeśli chodzi tylko o drinka."
-    ],
-    "why": "Opisujesz to, co widziałeś, więc nie brzmi to jak zagajenie z zapasu. Prośba o polecenie daje jej rolę eksperta i powód, żeby odpowiedzieć."
-   },
-   {
-    "ctx": "Domówka. W kuchni opowiada historię o promie i zepsutym samochodzie, a wszyscy przestali rozmawiać i słuchają.",
-    "said": "Fajnie opowiadasz.",
-    "better": [
-     "Zrobiłaś pauzę dokładnie przed puentą i cała kuchnia czekała. Tego się nie da nauczyć z książki.",
-     "Przyszedłem tu po lód i zostałem na dwadzieścia minut przez Twoją historię. Co się w końcu stało z tym samochodem?"
-    ],
-    "why": "Pokazujesz, co konkretnie zrobiła dobrze i jak to zadziałało na ludzi. Pytanie o dalszy ciąg jest naturalnym powodem, żeby rozmawiać dalej we dwoje."
-   },
-   {
-    "ctx": "Spotkanie autorskie w księgarni. Powiedziała autorowi, że się z nim nie zgadza, spokojnie i z argumentem. Potem stoicie obok siebie przy stoliku z książkami.",
-    "said": "Dobre pytanie zadałaś.",
-    "better": [
-     "Powiedziałaś mu, że się nie zgadzasz, i zrobiłaś to tak, że się uśmiechnął. Rzadko widzę, żeby ktoś to umiał.",
-     "Pół sali myślało to samo, a odezwałaś się Ty. Jestem Paweł, chętnie posłucham reszty tego argumentu."
-    ],
-    "why": "Doceniasz odwagę i sposób, a nie samo pytanie. To komplement dla jej myślenia, więc dalsza rozmowa od razu ma temat."
-   },
-   {
-    "ctx": "To ona wybrała miejsce na spotkanie i jest naprawdę dobre.",
-    "said": "Fajne miejsce.",
-    "better": [
-     "Dobrze wybierasz. Sam bym tu nie trafił, a już wiem, że wrócę.",
-     "Po tym miejscu widzę, że masz gust. Następnym razem też Ty wybierasz."
-    ],
-    "why": "Chwalisz jej decyzję, czyli coś, na co miała wpływ. Przy okazji zapowiadasz następny raz."
-   },
-   {
-    "ctx": "Wesele znajomych. Wyciągnęła na parkiet starszego wujka, a potem pół stołu, i tańczy bez oglądania się na innych.",
-    "said": "Świetnie tańczysz.",
-    "better": [
-     "Wyciągnęłaś na parkiet wujka, a on siedział przy stole cały wieczór. Przy Tobie ludziom się chce.",
-     "Widać, że tańczysz dla siebie, a nie dla sali. Mogę dołączyć na jeden kawałek?"
-    ],
-    "why": "Technikę tańca ocenia się jak na konkursie, a Ty mówisz o tym, co jej obecność robi z ludźmi. Druga wersja kończy się prostym pytaniem, na które łatwo odpowiedzieć „tak” albo „nie”."
-   },
-   {
-    "ctx": "Pub. Kelner wylał jej pół piwa na stół i zaczął nerwowo przepraszać, a ona go uspokoiła i sama sięgnęła po serwetki.",
-    "said": "Miła jesteś.",
-    "better": [
-     "Kelner wylał Ci piwo na stół, a Ty jeszcze jego uspokajałaś. Dużo to mówi o człowieku.",
-     "Widziałem, jak zareagowałaś na tę wpadkę. Większość przewróciłaby oczami, a Ty mu uratowałaś wieczór."
-    ],
-    "why": "„Miła” to etykieta bez pokrycia, bo jej nie znasz. Opisana scena jest dowodem, że mówisz o niej, a nie o każdej kobiecie w tym pubie."
-   },
-   {
-    "ctx": "Pub quiz. Zagadałeś do kapitanki drużyny przy sąsiednim stoliku. Odpowiedziała uprzejmie jednym zdaniem i odwróciła się do znajomych.",
-    "said": "Naprawdę robisz wrażenie, wiesz?",
-    "better": [
-     "To pytanie o stolice wzięłaś w trzy sekundy, szacunek. Nie przeszkadzam, miłej gry.",
-     "Dobrze się Was słuchało przez cały quiz. Powodzenia w finale."
-    ],
-    "why": "Krótka odpowiedź i powrót do znajomych to grzeczne „nie”. Konkretny komplement bez żadnej prośby zostawia dobre wrażenie, a dokładany ogólnik byłby już naciskiem. Pamiętaj jednak, że po takim zdaniu wracasz do swojego stolika i nie próbujesz drugi raz."
-   },
-   {
-    "ctx": "Zadała Ci pytanie, nad którym musiałeś się chwilę zastanowić.",
-    "said": "Jesteś mądra.",
-    "better": [
-     "O to zapytała mnie dotąd jedna osoba i myślałem nad tym tydzień.",
-     "Lubię, że nie zadajesz pytań z listy. Daj mi sekundę, bo to dobre."
-    ],
-    "why": "Etykieta „mądra” jest oceną z góry. Pokazanie, jaki efekt wywołało jej pytanie, jest dowodem."
-   },
-   {
-    "ctx": "Pierwsza randka, szary listopad. Przyszła w intensywnie żółtym płaszczu.",
-    "said": "Ładnie się ubrałaś.",
-    "better": [
-     "Żółty płaszcz w listopadzie. Poznałem Cię z drugiego końca ulicy i od razu poprawił mi się humor.",
-     "Lubię, że wybrałaś ten kolor, kiedy całe miasto chodzi na szaro. To odwaga czy przekora?"
-    ],
-    "why": "Mówisz o jej wyborze i o tym, co z Tobą zrobił, a nie oceniasz wyglądu. Kolor wybrała sama, więc komplement trafia w jej gust i charakter."
-   },
-   {
-    "ctx": "Randka. Wraca do tematu Twojego brata, o którym wspomniałeś jednym zdaniem w wiadomości dwa tygodnie temu.",
-    "said": "Dobrze się z Tobą rozmawia.",
-    "better": [
-     "Pamiętasz, że wspomniałem o bracie dwa tygodnie temu, w jednej wiadomości. Mało kto tak słucha.",
-     "Wracasz do rzeczy, o których sam zapomniałem, że Ci mówiłem. Czuję się przy Tobie wysłuchany, a to rzadkie."
-    ],
-    "why": "Uważne słuchanie to wysiłek i mało kto go zauważa. Kiedy nazwiesz dokładnie, co zapamiętała, wie, że Ty też słuchasz."
-   },
-   {
-    "ctx": "Randka. Powiedziała wprost, że Twój ulubiony film jest nudny, i podała dwa powody.",
-    "said": "Masz charakter.",
-    "better": [
-     "Powiedziałaś, że mój ulubiony film jest nudny, i nawet nie mrugnęłaś. Wolę to niż grzeczne potakiwanie.",
-     "Podoba mi się, że się ze mną nie zgadzasz i umiesz powiedzieć dlaczego. Prawie mnie przekonałaś, mów dalej."
-    ],
-    "why": "Pokazujesz, że jej własne zdanie Cię przyciąga, a nie uraża. Dzięki temu na kolejnych spotkaniach nie musi niczego wygładzać."
-   },
-   {
-    "ctx": "W aplikacji randkowej ma zdjęcie z grani w Tatrach.",
-    "said": "Hej, ładne zdjęcia.",
-    "better": [
-     "Trzecie zdjęcie to Orla Perć, dobrze widzę? Wyglądasz tam na kogoś, kto nie zawraca w połowie.",
-     "To zdjęcie z gór wygląda na koniec długiego dnia. Warto było?"
-    ],
-    "why": "Pierwsza wiadomość ma pokazać, że obejrzałeś profil, a nie rozesłałeś to samo do dwudziestu osób."
-   },
-   {
-    "ctx": "Druga randka na ściance wspinaczkowej. Ona wspina się od lat, Ty jesteś pierwszy raz i trzeci raz pytasz o to samo.",
-    "said": "Dobra jesteś w tym.",
-    "better": [
-     "Wytłumaczyłaś mi ten chwyt trzy razy i ani razu nie westchnęłaś. Masz cierpliwość dobrego trenera.",
-     "Zanim ruszysz, oglądasz całą drogę od dołu do góry. Zgaduję, że poza ścianą robisz tak samo?"
-    ],
-    "why": "Że dobrze się wspina, wie od lat. Nowe jest to, co zauważyłeś w jej sposobie działania, a pytanie przenosi rozmowę ze sportu na nią samą."
-   },
-   {
-    "ctx": "Randka. Opowiada, że rok temu odeszła z etatu w korporacji i otworzyła własną pracownię.",
-    "said": "Odważna jesteś.",
-    "better": [
-     "Zostawiłaś pewną pensję i mówisz o tym bez dramatyzowania. Co było najtrudniejsze w pierwszym miesiącu?",
-     "Większość ludzi o takim ruchu gada latami. Ty go zrobiłaś i to mi imponuje bardziej niż sam pomysł."
-    ],
-    "why": "„Odważna” zamyka temat jednym słowem. Pytanie o najtrudniejszy moment pokazuje, że interesuje Cię jej droga, a nie tylko efektowna historia."
-   },
-   {
-    "ctx": "Wieczór po udanej randce. Piszesz do niej pierwszą wiadomość.",
-    "said": "Było bardzo miło.",
-    "better": [
-     "Dalej myślę o Twojej teorii, że ludzi poznaje się po tym, jak traktują psy. Sprawdziłem na sąsiedzie, działa.",
-     "Najlepszy moment wieczoru: kiedy zaczęłaś rysować mi mapę Lizbony na serwetce. Chcę zobaczyć ciąg dalszy, pasuje Ci sobota?"
-    ],
-    "why": "„Było miło” pisze się też po nudnym spotkaniu. Konkretny moment mówi jej, co z wieczoru zostało Ci w głowie, a druga wersja od razu proponuje następny krok."
-   },
-   {
-    "ctx": "Ugotowała kolację i widać, że się przyłożyła.",
-    "said": "Bardzo dobre.",
-    "better": [
-     "Ten sos jest zrobiony od zera, prawda? Czuć, że ktoś nad nim stał.",
-     "Zjadłbym to w dobrej restauracji i nie mrugnął przy rachunku."
-    ],
-    "why": "Nazwij to, w co włożyła wysiłek. Ogólna pochwała brzmi jak grzeczność, konkretna jak uwaga."
-   },
-   {
-    "ctx": "Randka. Wspomina mimochodem, że w zeszły weekend pojechała trzysta kilometrów, żeby pomóc przyjaciółce w przeprowadzce.",
-    "said": "Dobra z Ciebie przyjaciółka.",
-    "better": [
-     "Pojechałaś trzysta kilometrów, żeby nosić komuś kartony. Twoi znajomi mają szczęście i chyba o tym wiedzą.",
-     "Opowiadasz o tym i ani razu nie padło „musiałam”. Po tym poznaję ludzi, na których można polegać."
-    ],
-    "why": "Powtarzasz jej fakt i wyciągasz z niego wniosek o niej. Taki komplement trudno zbyć, bo opiera się na tym, co sama przed chwilą powiedziała."
+    "why": "Nazywasz wysiłek, jaki włożył w odpowiedź, zamiast kwitować ją jednym słowem. Druga wersja zamienia wdzięczność w konkretną propozycję."
    },
    {
     "ctx": "Stały związek. Partnerka wraca z pracy po ważnej prezentacji, nad którą siedziała trzy wieczory, i mówi, że poszło dobrze.",
@@ -545,6 +356,42 @@ const DATA = {
     "why": "„Jestem dumny” jest o Tobie, a ona chce opowiedzieć o sobie. Kiedy przywołujesz jej wysiłek i decyzję, widzi, że śledziłeś całą drogę, a nie tylko wynik."
    },
    {
+    "ctx": "Szwagier opowiada o swojej pracy w warsztacie stolarskim i wyraźnie się ożywia.",
+    "said": "Fajną masz pracę.",
+    "better": [
+     "Zmienia Ci się głos, kiedy o tym mówisz. Widać, że to lubisz.",
+     "Mówisz o tym tak, że mam ochotę zmienić zawód."
+    ],
+    "why": "Doceniasz jego, a nie zawód. Obserwację zachowania trudno podrobić, więc brzmi szczerze."
+   },
+   {
+    "ctx": "Znajoma poleca Ci książki i przyznaje, że jednej głośnej powieści nie skończyła i się tego nie wstydzi.",
+    "said": "Też lubię czytać.",
+    "better": [
+     "Rzadko kto przyznaje się do porzuconej książki. Rzuciłaś ją z ulgą czy z wyrzutami sumienia?",
+     "Reportaż obok kryminału, czyli czytasz to, co Cię ciekawi, a nie to, co wypada. Co Cię ostatnio trzymało do rana?"
+    ],
+    "why": "„Też lubię” mówi o Tobie, a nie o niej. Zauważony szczegół pokazuje, co Ci się spodobało w jej sposobie myślenia."
+   },
+   {
+    "ctx": "Zaproponowałeś sąsiadowi, żebyście wspólnie postawili płot. Odpisał: „Dzięki, ale w tym roku nie mam na to budżetu”.",
+    "said": "Szkoda, myślałem, że się dogadamy.",
+    "better": [
+     "Dzięki, że piszesz wprost. Wróćmy do tematu wiosną.",
+     "Doceniam jasną odpowiedź. Postawię na razie swoją część, resztę obgadamy, kiedy będziesz gotowy."
+    ],
+    "why": "Zamiast robić wyrzut, doceniasz to, że dostałeś jasną odpowiedź. Sąsiadami będziecie jeszcze długo, więc lepiej zostawić temat otwarty niż urażony."
+   },
+   {
+    "ctx": "Mama, która zawsze pisze SMS-y, pierwszy raz nagrała Ci wiadomość głosową.",
+    "said": "Fajnie, że się nagrałaś.",
+    "better": [
+     "Nagrałaś się i od razu słyszę, w jakim jesteś humorze. Dużo lepsze niż SMS.",
+     "Słuchałem Twojej wiadomości w aucie dwa razy. Nagrywaj częściej, lubię słyszeć Twój głos."
+    ],
+    "why": "Mówisz, co konkretnie dała Ci ta wiadomość, więc mama wie, że warto to powtórzyć. Ogólne „fajnie” tego nie załatwia."
+   },
+   {
     "ctx": "Stały związek. Partnerka sama zaplanowała Wasz wyjazd: nocleg, prom, trasę.",
     "said": "Dzięki, że to ogarnęłaś.",
     "better": [
@@ -552,6 +399,42 @@ const DATA = {
      "Dzięki Tobie w piątek po prostu wsiadam do auta i jadę. Wiem, ile za tym stoi telefonów."
     ],
     "why": "„Ogarnęłaś” chowa całą robotę w jednym słowie. Wymienione szczegóły pokazują, że widzisz pracę, a nie tylko gotowy plan."
+   },
+   {
+    "ctx": "Przyjaciel śmieje się głośno, bez krępowania się.",
+    "said": "Wesoły z Ciebie człowiek.",
+    "better": [
+     "Śmiejesz się tak, że stolik obok też się uśmiecha.",
+     "Przy Tobie nawet słaby żart brzmi dobrze, bo śmiejesz się całym sobą."
+    ],
+    "why": "Opisujesz efekt, jaki jego śmiech ma na innych, zamiast przyklejać mu etykietę. Taki komplement zostaje w pamięci, bo jest tylko o nim."
+   },
+   {
+    "ctx": "Bar. Kolega wypytuje barmana o gin tak, że widać, że się zna.",
+    "said": "Widzę, że znasz się na drinkach.",
+    "better": [
+     "Zadałeś barmanowi takie pytanie, że aż się wyprostował. Co mi polecisz, skoro wiesz, co tu jest dobre?",
+     "Zamawiasz bez patrzenia w kartę. Wybierz dziś też dla mnie."
+    ],
+    "why": "Opisujesz scenę, którą widziałeś, a nie wystawiasz ocenę. Prośba o polecenie pozwala mu z tej wiedzy skorzystać."
+   },
+   {
+    "ctx": "Domówka. Znajoma opowiada w kuchni historię o promie i zepsutym samochodzie, a wszyscy przestali rozmawiać i słuchają.",
+    "said": "Fajnie opowiadasz.",
+    "better": [
+     "Zrobiłaś pauzę dokładnie przed puentą i cała kuchnia czekała. Tego się nie da nauczyć z książki.",
+     "Przyszedłem tu po lód i zostałem na dwadzieścia minut przez Twoją historię. Co się w końcu stało z tym samochodem?"
+    ],
+    "why": "Wskazujesz moment, w którym jej opowieść zadziałała. To pokazuje, że słuchałeś uważnie, a nie tylko grzecznie."
+   },
+   {
+    "ctx": "Zebranie wspólnoty mieszkaniowej. Sąsiadka powiedziała zarządcy, że się z nim nie zgadza, spokojnie i z argumentem. Po zebraniu stoicie obok siebie na klatce.",
+    "said": "Dobrze pani powiedziała.",
+    "better": [
+     "Powiedziała mu pani, że się nie zgadza, i zrobiła to tak, że zaczął notować. Rzadko widzę, żeby ktoś to umiał.",
+     "Pół sali myślało to samo, a odezwała się pani. Dziękuję, bo ten remont dotyczy też mojego piętra."
+    ],
+    "why": "Mówisz, co dokładnie zrobiła i jaki to dało efekt. Dzięki temu pochwała brzmi jak obserwacja, a nie uprzejmość."
    },
    {
     "ctx": "Stały związek. Partnerka wraca od fryzjera z krótkim cięciem, o którym mówiła od pół roku.",
@@ -563,6 +446,51 @@ const DATA = {
     "why": "Przy dużej zmianie czeka na coś więcej niż grzeczne „ładnie”. Kiedy chwalisz decyzję, pokazujesz, że pamiętasz, ile się nad nią zastanawiała."
    },
    {
+    "ctx": "To przyjaciel wybrał miejsce na spotkanie i jest naprawdę dobre.",
+    "said": "Fajne miejsce.",
+    "better": [
+     "Dobrze wybierasz. Sam bym tu nie trafił, a już wiem, że wrócę.",
+     "Po tym miejscu widzę, że masz nosa. Następnym razem też Ty wybierasz."
+    ],
+    "why": "Chwalisz jego wybór, a nie lokal. To on poświęcił czas na szukanie i to chce usłyszeć."
+   },
+   {
+    "ctx": "Wesele w rodzinie. Kuzynka wyciągnęła na parkiet starszego wujka, a potem pół stołu.",
+    "said": "Świetnie tańczysz.",
+    "better": [
+     "Wyciągnęłaś na parkiet wujka, a on siedział przy stole cały wieczór. Przy Tobie ludziom się chce.",
+     "Bez Ciebie nasz stół przesiedziałby całe wesele. Dzięki, że nas ruszyłaś."
+    ],
+    "why": "Nie oceniasz tańca, tylko nazywasz to, co zrobiła dla innych. Taką rzecz rzadko ktoś zauważa na głos."
+   },
+   {
+    "ctx": "Pub. Kelner wylał Twojemu koledze pół piwa na stół i zaczął nerwowo przepraszać, a kolega go uspokoił i sam sięgnął po serwetki.",
+    "said": "Miły jesteś.",
+    "better": [
+     "Kelner wylał Ci piwo na stół, a Ty jeszcze jego uspokajałeś. Dużo to mówi o człowieku.",
+     "Widziałem, jak zareagowałeś na tę wpadkę. Większość przewróciłaby oczami, a Ty mu uratowałeś wieczór."
+    ],
+    "why": "„Miły” to etykieta, a opis konkretnej reakcji jest dowodem. Kolega dowiaduje się, co dokładnie w jego zachowaniu zrobiło na Tobie wrażenie."
+   },
+   {
+    "ctx": "Pub quiz. Po grze mijasz kapitana drużyny, która wygrała z Wami o punkt.",
+    "said": "Dobrzy jesteście.",
+    "better": [
+     "To pytanie o stolice wziąłeś w trzy sekundy, szacunek.",
+     "Przegraliśmy z Wami o punkt i nie mam żalu. Odpowiedź o Burkina Faso była nie do przebicia."
+    ],
+    "why": "Gratulujesz konkretnego zagrania, więc słychać, że śledziłeś grę. Krótko i bez przeciągania, bo to tylko gest po meczu."
+   },
+   {
+    "ctx": "Nastoletni syn znajomych zadał Ci pytanie o Twoją pracę, nad którym musiałeś się chwilę zastanowić.",
+    "said": "Mądry jesteś.",
+    "better": [
+     "O to zapytała mnie dotąd jedna osoba i myślałem nad tym tydzień.",
+     "Lubię, że nie zadajesz pytań z listy. Daj mi sekundę, bo to dobre."
+    ],
+    "why": "Doceniasz pytanie, a nie inteligencję w ogóle. Nastolatek od razu słyszy różnicę między pochwałą z grzeczności a prawdziwym zainteresowaniem."
+   },
+   {
     "ctx": "Stały związek, dzień po kłótni. Wczoraj to ona pierwsza zaproponowała spokojną rozmowę, chociaż wina była po Twojej stronie.",
     "said": "Dobrze, że się pogodziliśmy.",
     "better": [
@@ -570,6 +498,42 @@ const DATA = {
      "Podoba mi się, jak się kłócisz: mówisz, o co Ci chodzi, i nie wyciągasz spraw sprzed roku. Uczę się tego od Ciebie."
     ],
     "why": "Zgodę zrobiła ona, a ogólne zdanie rozmywa jej zasługę. Nazwany gest sprawia, że następnym razem łatwiej będzie zrobić go każdemu z Was. Pamiętaj jednak, że komplement nie zastępuje przeprosin, jeśli jeszcze ich nie usłyszała."
+   },
+   {
+    "ctx": "Szary listopad. Koleżanka z dawnej pracy przychodzi na kawę w intensywnie żółtym płaszczu.",
+    "said": "Ładny płaszcz.",
+    "better": [
+     "Żółty płaszcz w listopadzie. Poznałem Cię z drugiego końca ulicy i od razu poprawił mi się humor.",
+     "Całe miasto chodzi na szaro, a Ty w żółtym. To odwaga czy przekora?"
+    ],
+    "why": "Mówisz o jej wyborze i o tym, jaki dał efekt, zamiast oceniać wygląd. Pytanie na końcu zamienia komplement w rozmowę."
+   },
+   {
+    "ctx": "Przyjaciel wraca do tematu Twojego brata, o którym wspomniałeś jednym zdaniem dwa tygodnie temu.",
+    "said": "Dobrze się z Tobą rozmawia.",
+    "better": [
+     "Pamiętasz, że wspomniałem o bracie dwa tygodnie temu, jednym zdaniem. Mało kto tak słucha.",
+     "Wracasz do rzeczy, o których sam zapomniałem, że Ci mówiłem. Dobrze mieć takiego rozmówcę."
+    ],
+    "why": "Nazywasz dokładnie to, co zrobił: zapamiętał i wrócił do tematu. Dzięki temu wie, że jego uważność nie przeszła niezauważona."
+   },
+   {
+    "ctx": "Kolega powiedział wprost, że Twój ulubiony film jest nudny, i podał dwa powody.",
+    "said": "Masz charakter.",
+    "better": [
+     "Powiedziałeś, że mój ulubiony film jest nudny, i nawet nie mrugnąłeś. Wolę to niż grzeczne potakiwanie.",
+     "Podoba mi się, że się ze mną nie zgadzasz i umiesz powiedzieć dlaczego. Prawie mnie przekonałeś, mów dalej."
+    ],
+    "why": "Doceniasz szczerość i argumenty, więc on nie musi się wycofywać ze swojego zdania. Niezgoda zostaje ciekawą rozmową, a nie sporem."
+   },
+   {
+    "ctx": "Znajomy wrzucił zdjęcie z grani w Tatrach.",
+    "said": "Ładne zdjęcie.",
+    "better": [
+     "To Orla Perć, dobrze widzę? Wyglądasz tam na kogoś, kto nie zawraca w połowie.",
+     "To zdjęcie wygląda na koniec długiego dnia. Warto było?"
+    ],
+    "why": "„Ładne zdjęcie” dostaje każdy. Pytanie o miejsce albo o to, co było przed zdjęciem, pokazuje, że Cię zaciekawiło."
    },
    {
     "ctx": "Stały związek. Wracacie z obiadu u Twojej mamy, a ona trzeci raz opowiadała partnerce tę samą historię z sanatorium.",
@@ -581,6 +545,42 @@ const DATA = {
     "why": "„Byłaś miła” brzmi, jakby zdała egzamin z zachowania. Opis tego, co zrobiła, pokazuje, że widziałeś jej takt, a nie tylko brak zgrzytów."
    },
    {
+    "ctx": "Kolega, który wspina się od lat, zabrał Cię pierwszy raz na ściankę. Trzeci raz pytasz go o to samo.",
+    "said": "Dobry jesteś w tym.",
+    "better": [
+     "Wytłumaczyłeś mi ten chwyt trzy razy i ani razu nie westchnąłeś. Masz cierpliwość dobrego trenera.",
+     "Zanim ruszysz, oglądasz całą drogę od dołu do góry. Zgaduję, że poza ścianą robisz tak samo?"
+    ],
+    "why": "To, że dobrze się wspina, wie od dawna. O tym, że cierpliwie tłumaczy i najpierw czyta drogę, pewnie nikt mu jeszcze nie powiedział."
+   },
+   {
+    "ctx": "Znajoma opowiada, że rok temu odeszła z etatu w korporacji i otworzyła własną pracownię.",
+    "said": "Odważna jesteś.",
+    "better": [
+     "Zostawiłaś pewną pensję i mówisz o tym bez dramatyzowania. Co było najtrudniejsze w pierwszym miesiącu?",
+     "Większość ludzi o takim ruchu gada latami. Ty go zrobiłaś i to mi imponuje bardziej niż sam pomysł."
+    ],
+    "why": "„Odważna” słyszała od wszystkich. Pytanie o najtrudniejszy moment pokazuje, że interesuje Cię, jak było naprawdę."
+   },
+   {
+    "ctx": "Wieczór po udanej kolacji u przyjaciół. Piszesz do nich wiadomość.",
+    "said": "Było bardzo miło.",
+    "better": [
+     "Dalej myślę o Waszej teorii, że ludzi poznaje się po tym, jak traktują psy. Sprawdziłem na sąsiedzie, działa.",
+     "Najlepszy moment wieczoru: kiedy Marek zaczął rysować mapę Lizbony na serwetce. Ciąg dalszy u nas, pasuje Wam sobota za dwa tygodnie?"
+    ],
+    "why": "„Było miło” pisze się po każdej kolacji. Jeden zapamiętany szczegół pokazuje, że ten wieczór różnił się od innych."
+   },
+   {
+    "ctx": "Teściowa ugotowała obiad i widać, że się przyłożyła.",
+    "said": "Bardzo dobre.",
+    "better": [
+     "Ten sos jest zrobiony od zera, prawda? Czuć, że ktoś nad nim stał.",
+     "Zjadłbym to w dobrej restauracji i nie mrugnął przy rachunku."
+    ],
+    "why": "Doceniasz pracę, a nie tylko smak. Kto stał dwie godziny przy garnku, chce usłyszeć, że to widać."
+   },
+   {
     "ctx": "Stały związek. Partnerka od pół roku uczy się włoskiego, a wczoraj w restauracji zamówiła po włosku całą kolację.",
     "said": "Fajnie, że Ci się chce.",
     "better": [
@@ -588,6 +588,24 @@ const DATA = {
      "Co wieczór dwadzieścia minut z tym włoskim, nawet po ciężkim dniu. Imponuje mi to bardziej, niż Ci mówię."
     ],
     "why": "Zestawienie punktu startu z wczorajszą kolacją pokazuje jej postęp, a sama może go nie widzieć. Doceniasz systematyczność, a nie talent."
+   },
+   {
+    "ctx": "Kolega wspomina mimochodem, że w zeszły weekend pojechał trzysta kilometrów, żeby pomóc przyjacielowi w przeprowadzce.",
+    "said": "Dobry z Ciebie kumpel.",
+    "better": [
+     "Pojechałeś trzysta kilometrów, żeby nosić komuś kartony. Twoi znajomi mają szczęście i chyba o tym wiedzą.",
+     "Opowiadasz o tym i ani razu nie padło „musiałem”. Po tym poznaję ludzi, na których można polegać."
+    ],
+    "why": "Powtarzasz fakt, który sam podał, i dodajesz, co on dla Ciebie znaczy. To mocniejsze niż ogólna pochwała charakteru."
+   },
+   {
+    "ctx": "Ojciec sam odnowił starą komodę po babci: zdjął lakier, wymienił okucia, dorobił brakującą szufladę.",
+    "said": "Ładnie wyszło.",
+    "better": [
+     "Dorobiłeś szufladę tak, że nie umiem wskazać, która jest nowa. Ile to zajęło wieczorów?",
+     "Babcia by ją poznała i jednocześnie by nie poznała. Najbardziej podobają mi się te okucia, skąd je wziąłeś?"
+    ],
+    "why": "„Ładnie wyszło” ocenia efekt, a pomija pracę. Szczegół, który zauważyłeś, i pytanie o proces pokazują, że rozumiesz, ile to kosztowało."
    },
    {
     "ctx": "Stały związek. Wczoraj wróciłeś wykończony po trudnym dniu, a ona o nic nie pytała, zrobiła herbatę i dała Ci godzinę spokoju.",
@@ -601,250 +619,43 @@ const DATA = {
   ],
   "riposta": [
    {
-    "ctx": "Siedzisz przy barze z kartą w ręku. Kobieta obok zagaduje z uśmiechem.",
+    "ctx": "Siedzisz w restauracji z kartą w ręku. Przyjaciel zagaduje z uśmiechem.",
     "said": "Wyglądasz, jakbyś miał zaraz zamówić coś, czego pożałujesz.",
     "better": [
-     "Serio? To co byś poleciła?",
+     "Serio? To co byś polecił?",
      "Zdecydowanie. Uratuj mnie, co bierzesz?"
     ],
-    "why": "Przyjmujesz zaczepkę bez tłumaczenia się i oddajesz jej prowadzenie pytaniem. Tak zaczyna się rozmowa z filmu."
+    "why": "Przyjmujesz zaczepkę bez tłumaczenia się i oddajesz prowadzenie pytaniem. Rozmowa od razu robi się lżejsza."
    },
    {
-    "ctx": "Piszecie w aplikacji od dwóch dni. Zaproponowałeś kawę.",
-    "said": "Wolę najpierw trochę dłużej popisać.",
+    "ctx": "Zaproponowałeś znajomemu wspólny wyjazd na weekend.",
+    "said": "Muszę to jeszcze przemyśleć.",
     "better": [
-     "Jasne, piszmy. To wracam do pytania, na które nie odpowiedziałaś: skąd ten rower na trzecim zdjęciu?",
-     "W porządku, nie ma pośpiechu. Powiedz, gdy będziesz miała ochotę na kawę, zaproszenie jest aktualne."
+     "Jasne. Nocleg trzymają mi do środy, daj znać do tego czasu.",
+     "W porządku. Czego Ci brakuje do decyzji: terminu, kosztów czy składu?"
     ],
-    "why": "Przyjmujesz jej tempo bez urazy i bez targowania się o termin. Rozmowa toczy się dalej, a propozycja zostaje na stole, więc nie musisz jej powtarzać co dwa dni."
+    "why": "Przyjmujesz jego tempo bez urazy i bez nacisku. Termin albo pytanie o to, czego brakuje, chronią przed tym, że sprawa rozmyje się w „zobaczymy”."
    },
    {
-    "ctx": "Masz parę w aplikacji. Ona zaczyna od zaczepki.",
-    "said": "Twój profil niewiele o Tobie mówi.",
+    "ctx": "Spotkanie klasowe po dwudziestu latach. Kolega wita Cię zaczepką.",
+    "said": "No proszę, a mówili, że Ty się nigdy nie ustatkujesz.",
     "better": [
-     "Fakt, pisałem go w pięć minut. Co chciałabyś wiedzieć najpierw?",
-     "Zgadza się, resztę wolę opowiadać niż opisywać. Zadaj jedno pytanie, odpowiem bez wykrętów."
+     "Też tak mówiłem. A potem poznałem kogoś, kto miał inne zdanie.",
+     "Zgadza się, zajęło mi to dłużej niż innym. A Ty co robiłeś przez te dwadzieścia lat?"
     ],
-    "why": "Zgadzasz się z uwagą, zamiast bronić profilu, i od razu dajesz jej łatwy ruch. Tłumaczenie się brzmiałoby jak przeprosiny za siebie."
+    "why": "Zgadzasz się z zaczepką, zamiast się bronić, i od razu oddajesz piłkę. Tłumaczenie się brzmiałoby tak, jakby żart trafił w czuły punkt."
    },
    {
-    "ctx": "Pisaliście przez tydzień. Zapytałeś o spotkanie, odpowiedź przyszła wieczorem.",
-    "said": "Wiesz co, poznałam kogoś i chcę dać temu szansę.",
+    "ctx": "Zaprosiłeś kolegę do wspólnego biegania w soboty. Odpowiedź przyszła wieczorem.",
+    "said": "Wiesz co, zapisałem się już do innej grupy.",
     "better": [
-     "Dzięki, że dałaś znać, mało kto to robi. Powodzenia.",
-     "To dobra wiadomość dla Ciebie. Trzymam kciuki i nie zawracam już głowy."
+     "Dzięki, że dajesz znać. Powodzenia, widzimy się na mecie półmaratonu.",
+     "Dobrze, że biegasz. Gdyby Wam kiedyś brakowało jednego do sztafety, dzwoń."
     ],
-    "why": "To jasne „nie” podane uczciwie. Dziękujesz, życzysz dobrze i kończysz, bez pytań o tego drugiego i bez „gdyby coś się zmieniło”."
+    "why": "To jasne „nie” podane uczciwie. Dziękujesz, życzysz dobrze i nie dopytujesz, czemu tamta grupa jest lepsza."
    },
    {
-    "ctx": "Rozmawiacie od kilku minut i dobrze się bawicie.",
-    "said": "Jesteś dość pewny siebie jak na kogoś, kto nawet nie zna mojego imienia.",
-    "better": [
-     "To naprawmy to. Paweł.",
-     "Słuszna uwaga. Paweł. A Ty jesteś?"
-    ],
-    "why": "Zgadzasz się i od razu robisz następny krok. Żadnej obrony, żadnego popisu."
-   },
-   {
-    "ctx": "Odpisała po czterech dniach ciszy.",
-    "said": "Sorki, że dopiero teraz, miałam szalony tydzień.",
-    "better": [
-     "Nic się nie stało. Już po wszystkim, czy jeszcze trwa?",
-     "Spokojnie. Opowiesz przy kawie, co było w nim najbardziej szalone? Pasuje mi czwartek albo sobota."
-    ],
-    "why": "Nie wypominasz ciszy i nie udajesz, że jej nie było. Pytasz o nią albo od razu podajesz dwa terminy, żeby rozmowa nie utknęła znowu na pisaniu."
-   },
-   {
-    "ctx": "Trzecia wiadomość w aplikacji. Pyta wprost.",
-    "said": "Czego Ty tu właściwie szukasz?",
-    "better": [
-     "Związku, ale bez pośpiechu. Najpierw chcę sprawdzić, czy dobrze nam się rozmawia. A Ty?",
-     "Kogoś, z kim po godzinie rozmowy chce się zamówić drugą kawę. Na dłużej, nie na chwilę. A Ty czego szukasz?"
-    ],
-    "why": "Na proste pytanie odpowiadasz prosto, bo „zobaczymy, co życie przyniesie” brzmi jak unik. Oddajesz pytanie, żeby to była rozmowa, a nie przesłuchanie."
-   },
-   {
-    "ctx": "Zaproponowałeś spotkanie w sobotę. Odpowiedziała jednym zdaniem, bez innego terminu.",
-    "said": "W ten weekend nie dam rady.",
-    "better": [
-     "Jasne. Jeśli masz ochotę w innym terminie, podaj dzień, dopasuję się.",
-     "Rozumiem. Odezwij się, gdy będziesz miała wolny wieczór, chętnie się spotkam."
-    ],
-    "why": "Odmowa bez kontrpropozycji to często miękkie „nie”. Zostawiasz jedną otwartą furtkę i czekasz na jej ruch. Pamiętaj jednak, że trzy kolejne daty wysłane z rzędu zamieniają zaproszenie w nacisk."
-   },
-   {
-    "ctx": "Powiedziałeś jej komplement.",
-    "said": "Pewnie mówisz to każdej.",
-    "better": [
-     "Każdej, która zamawia negroni i czyta kartę od końca. Czyli na razie jednej.",
-     "Gdybym mówił to każdej, miałbym lepiej przećwiczone."
-    ],
-    "why": "To test, czy się spłoszysz. Odpowiedz lekko i wróć do konkretu, który dotyczy tylko jej."
-   },
-   {
-    "ctx": "Piszecie wieczorem, rozmowa idzie dobrze.",
-    "said": "Opowiedz mi o sobie coś, czego nie ma w profilu.",
-    "better": [
-     "Robię żurek na własnym zakwasie i przegrywam w każdą planszówkę. Twoja kolej.",
-     "Pojechałem kiedyś przez pół Polski na koncert i pomyliłem daty. Teraz Ty, tylko coś równie kompromitującego."
-    ],
-    "why": "Jeden konkretny szczegół mówi o Tobie więcej niż życiorys w trzech akapitach. Podaj prawdziwy, najlepiej trochę śmieszny, i oddaj jej kolejkę."
-   },
-   {
-    "ctx": "Wesele znajomych. Posadzono Was obok siebie, ona odzywa się pierwsza.",
-    "said": "Niech zgadnę, Ty też nikogo tu nie znasz?",
-    "better": [
-     "Znam pana młodego i od minuty Ciebie. Paweł.",
-     "Zgadłaś. To trzymajmy się razem, przynajmniej do tortu."
-    ],
-    "why": "Sama otworzyła rozmowę, więc wystarczy ją przyjąć i dodać jeden krok: imię albo wspólny plan na najbliższą godzinę."
-   },
-   {
-    "ctx": "Parapetówka u znajomych. Zaprosiłeś ją do tańca.",
-    "said": "Nie tańczę.",
-    "better": [
-     "W porządku, nie namawiam. Mogę się dosiąść na jedną piosenkę?",
-     "Jasne. To miłego wieczoru."
-    ],
-    "why": "Odmówiła tańca i tę odmowę przyjmujesz od razu, bez „no chodź, tylko jeden”. Pytanie o dosiadanie się daje jej drugi, łatwy wybór. Pamiętaj jednak, że jeśli odpowie krótko albo odwróci wzrok, pasuje już tylko druga wersja."
-   },
-   {
-    "ctx": "Zapytałeś, co poleca.",
-    "said": "Zależy. Na ile kłopotów masz dziś ochotę?",
-    "better": [
-     "Zaskocz mnie.",
-     "Na tyle, żeby było co wspominać. Wybieraj."
-    ],
-    "why": "Krótka odpowiedź pokazuje, że nie musisz niczego udowadniać. Im mniej słów, tym więcej pewności."
-   },
-   {
-    "ctx": "Bar, rozmawiacie od kilku minut. Zapytałeś, czy da się zaprosić na kawę.",
-    "said": "Mam chłopaka.",
-    "better": [
-     "To ma szczęście. Miłego wieczoru.",
-     "Jasne, dzięki, że mówisz. Dobrej zabawy."
-    ],
-    "why": "Nie sprawdzasz, czy to prawda, i nie pytasz, czy to coś poważnego. Krótkie, życzliwe zakończenie to jedyna odpowiedź, po której oboje czujecie się dobrze."
-   },
-   {
-    "ctx": "Wernisaż. Zagadnąłeś ją o obraz, przed którym stała.",
-    "said": "Ty tak zawsze zagadujesz obce kobiety?",
-    "better": [
-     "Rzadko. Dziś zrobiłem wyjątek, bo stoisz przed tym obrazem dłużej niż cała reszta sali razem.",
-     "Nie. Zwykle stoję z boku i potem żałuję przez tydzień, więc dziś wolałem spróbować."
-    ],
-    "why": "Pyta, czy to rutyna, czy chodzi o nią. Pierwsza wersja odpowiada obserwacją, druga szczerością. Obie działają, bo niczego nie udajesz."
-   },
-   {
-    "ctx": "Impreza u znajomych. Stoicie w kuchni z kieliszkami.",
-    "said": "A Ty czym się zajmujesz?",
-    "better": [
-     "Jeżdżę po firmach i sprawdzam, czemu sprzedaż wisi na jednym człowieku. Brzmi nudno, a bywa jak kryminał. A Ty?",
-     "Pomagam firmom poukładać sprzedaż. Ale dziś mam wolne, więc powiedz lepiej, skąd znasz gospodarzy."
-    ],
-    "why": "Nazwa stanowiska zamyka temat, a obrazek go otwiera. Jedno zdanie o pracy wystarczy, potem oddajesz głos, bo impreza to nie prezentacja."
-   },
-   {
-    "ctx": "Poprosiłeś o numer.",
-    "said": "Nie daję numeru nieznajomym.",
-    "better": [
-     "Rozsądnie. To zostawię Ci swój, a Ty zdecydujesz.",
-     "Szanuję to. W takim razie mam jeszcze dziesięć minut, żeby przestać być nieznajomym."
-    ],
-    "why": "Nie naciskasz i nie obrażasz się. Zostawiasz jej wybór, a to działa lepiej niż każda sztuczka."
-   },
-   {
-    "ctx": "Bar. Zaproponowałeś, że postawisz jej drinka.",
-    "said": "Stawiasz mi drinka, żeby mnie poderwać?",
-    "better": [
-     "Trochę tak. Ale drink do niczego Cię nie zobowiązuje, najwyżej do powiedzenia, czy dobry.",
-     "Stawiam, bo dobrze się rozmawia. Jeśli wolisz, każde płaci za siebie i gadamy dalej."
-    ],
-    "why": "Nazwała rzecz po imieniu, więc wykręcanie się wypadłoby gorzej niż prawda. Przyznajesz się do zainteresowania i od razu zdejmujesz z niej jakiekolwiek zobowiązanie."
-   },
-   {
-    "ctx": "Pierwsza randka, siedzicie od kwadransa.",
-    "said": "Szczerze mówiąc, prawie odwołałam.",
-    "better": [
-     "Cieszę się, że jednak przyszłaś. Co przeważyło?",
-     "Ja też miałem chwilę zawahania przed wejściem. Skoro już oboje jesteśmy, zamówmy coś dobrego."
-    ],
-    "why": "Powiedziała coś szczerego, więc nie obracaj tego w żart o sobie ani w pretensję. Zaciekawienie albo własna szczerość pokazują, że przy Tobie można mówić wprost."
-   },
-   {
-    "ctx": "Pierwsza randka. Pyta z ciekawością, bez złośliwości.",
-    "said": "Dlaczego właściwie jesteś sam?",
-    "better": [
-     "Bo po rozstaniu wolałem poczekać, niż być z kimś na siłę. Teraz mam ochotę próbować.",
-     "Krótka wersja: poprzedni związek się skończył i dałem sobie czas. Dłuższą opowiem, gdy poznamy się lepiej."
-    ],
-    "why": "Odpowiadasz spokojnie i krótko, bez narzekania na byłą i bez „sam nie wiem”. Wolno Ci zostawić szczegóły na później, o ile powiesz to wprost."
-   },
-   {
-    "ctx": "Podszedłeś, a ona odpowiada uprzejmie, ale krótko.",
-    "said": "Jestem tu z koleżankami.",
-    "better": [
-     "Jasne, nie zabieram Ci wieczoru. Bawcie się dobrze.",
-     "To nie przeszkadzam. Gdybyś później miała ochotę na pięć minut rozmowy, siedzę przy barze."
-    ],
-    "why": "To często grzeczne „nie”. Wycofanie się z klasą jest jedyną dobrą odpowiedzią i zostawia najlepsze wrażenie."
-   },
-   {
-    "ctx": "Spóźniłeś się na randkę dziesięć minut. Wita Cię z uniesioną brwią.",
-    "said": "Już myślałam, że mnie wystawiłeś.",
-    "better": [
-     "Przepraszam, źle policzyłem dojazd. Co pijesz? Pierwsze zamówienie biorę na siebie.",
-     "Masz prawo być zła, dziesięć minut to dużo. Przepraszam, to moja wina."
-    ],
-    "why": "Jedno zdanie przeprosin i jedna przyczyna, bez listy korków i objazdów. Pamiętaj jednak, że to nie miejsce na ripostę: żart zamiast „przepraszam” powie jej, że jej czas mało Cię obchodzi."
-   },
-   {
-    "ctx": "Koniec pierwszej randki. Kelner przynosi rachunek, sięgasz po portfel.",
-    "said": "Podzielmy się rachunkiem.",
-    "better": [
-     "Dziś zapraszam ja, bo to ja Cię tu wyciągnąłem. Jeśli wolisz po połowie, nie będę się spierał.",
-     "Dobrze, dzielimy. Następnym razem Ty wybierasz miejsce."
-    ],
-    "why": "Mówisz raz, co proponujesz, i zostawiasz jej ostatnie słowo. Przepychanka o rachunek pokazuje, że nie słuchasz, a dla części kobiet płacenie za siebie to sposób, żeby czuć się swobodnie."
-   },
-   {
-    "ctx": "Odprowadzasz ją po drugiej randce i proponujesz kolejne spotkanie.",
-    "said": "Fajnie było, ale zostańmy chyba przy koleżeństwie.",
-    "better": [
-     "Dziękuję, że mówisz wprost. Dobrze mi się z Tobą rozmawiało, powodzenia.",
-     "Rozumiem. Koleżeństwa Ci nie obiecam, bo szukam czegoś innego, ale oba wieczory były udane."
-    ],
-    "why": "Przyjmujesz decyzję bez pytania „dlaczego” i bez przekonywania. Druga wersja jest na sytuację, gdy koleżeństwo byłoby z Twojej strony czekaniem na zmianę zdania. Wtedy uczciwiej powiedzieć to od razu."
-   },
-   {
-    "ctx": "Masz parę w aplikacji. Jej pierwsza wiadomość.",
-    "said": "Hej",
-    "better": [
-     "Hej. Jedno ważne pytanie na start: pierogi ruskie czy z mięsem?",
-     "Hej. Uprzedzam, że po Twoim profilu mam trzy pytania. Zacznę od najłatwiejszego."
-    ],
-    "why": "Na „hej” nie odpowiadaj „hej, co tam”. Daj coś lekkiego, na co łatwo odpisać."
-   },
-   {
-    "ctx": "Druga randka, spacer. Od minuty idziecie w ciszy.",
-    "said": "Zamilkłeś. O czym myślisz?",
-    "better": [
-     "Że dobrze mi się z Tobą milczy, a to mi się rzadko zdarza.",
-     "Zastanawiałem się, czy zaproponować Ci kolację po tym spacerze. Proponuję."
-    ],
-    "why": "Mówisz prawdziwą myśl zamiast „a, o niczym”. Cisza przestaje być niezręczna, gdy ją nazwiesz albo zamienisz w konkretną propozycję."
-   },
-   {
-    "ctx": "Pierwsza randka. Właśnie powiedziałeś, że pracujesz w sprzedaży.",
-    "said": "Handlowiec? To pewnie każdemu umiesz wszystko wcisnąć.",
-    "better": [
-     "Dobry handlowiec głównie słucha. Wciskanie zostawiam tym od garnków na pokazach.",
-     "Dlatego dziś niczego nie sprzedaję. Najwyżej namówię Cię na deser, i to tylko jeśli sama zechcesz."
-    ],
-    "why": "Stereotyp przyjmujesz z uśmiechem, bez wykładu o zawodzie. Jedno lekkie zdanie pokazuje dystans do siebie, a obrona potwierdziłaby, że trafiła w czuły punkt."
-   },
-   {
-    "ctx": "Wieczór w domu. Siedzicie na kanapie, Ty przewijasz ekran.",
+    "ctx": "Wieczór w domu. Siedzicie z partnerką na kanapie, Ty przewijasz ekran.",
     "said": "Znowu siedzisz w telefonie.",
     "better": [
      "Masz rację. Odkładam, jestem.",
@@ -853,16 +664,43 @@ const DATA = {
     "why": "Pod tą uwagą jest prośba o uwagę, nie spór o telefon. Odpowiadasz czynem albo konkretnym terminem, bo „przecież tylko sprawdzam” zaczyna kłótnię."
    },
    {
-    "ctx": "Drugi drink. Patrzy na Ciebie z przymrużonym okiem.",
-    "said": "Jeszcze nie zdecydowałam, czy Cię lubię.",
+    "ctx": "Grill u sąsiadów. Od kwadransa rozmawiasz z kimś nowo poznanym i dobrze się bawicie.",
+    "said": "Gadamy już kwadrans, a ja dalej nie wiem, jak masz na imię.",
     "better": [
-     "Spokojnie, mam cały wieczór, żeby Ci pomóc.",
-     "Uczciwie. Powiedz, gdy będziesz wiedziała, ja już zdecydowałem."
+     "To naprawmy to. Paweł.",
+     "Słuszna uwaga. Paweł, mieszkam pod siódemką. A Ty?"
     ],
-    "why": "Nie zabiegasz o werdykt. Pokazujesz, że dobrze Ci w tej rozmowie niezależnie od wyniku."
+    "why": "Zgadzasz się i od razu robisz następny krok. Żadnej obrony, żadnego popisu."
    },
    {
-    "ctx": "Rozmawiacie o weekendzie. Mówi to pół żartem, pół serio.",
+    "ctx": "Przyjaciel odpisał po czterech dniach ciszy.",
+    "said": "Sorki, że dopiero teraz, miałem szalony tydzień.",
+    "better": [
+     "Nic się nie stało. Już po wszystkim, czy jeszcze trwa?",
+     "Spokojnie. Opowiesz przy piwie, co było w nim najbardziej szalone? Pasuje mi czwartek albo sobota."
+    ],
+    "why": "Nie wypominasz ciszy i nie udajesz, że jej nie było. Pytasz o niego albo od razu podajesz dwa terminy."
+   },
+   {
+    "ctx": "Imieniny u cioci. Wujek pyta przy całym stole.",
+    "said": "A ile Ty właściwie zarabiasz na tym swoim?",
+    "better": [
+     "Wystarczająco, żebym nie chciał wracać na etat. A jak Twoja działka, wujku?",
+     "Tyle, że starcza na życie i na wakacje. Szczegóły zostawiam księgowej."
+    ],
+    "why": "Odpowiadasz lekko, nie podajesz kwoty i nie obrażasz się. Stawiasz granicę bez awantury, a zmiana tematu pozwala wujkowi wyjść z twarzą."
+   },
+   {
+    "ctx": "Zaproponowałeś bratu wspólny obiad w sobotę. Odpowiedział jednym zdaniem, bez innego terminu.",
+    "said": "W ten weekend nie dam rady.",
+    "better": [
+     "Jasne. Podaj dzień, który Ci pasuje, dopasuję się.",
+     "Rozumiem. To celuję w kolejną sobotę, chyba że wolisz niedzielę."
+    ],
+    "why": "Nie robisz wyrzutu i nie zgadujesz, co się za tym kryje. Zostawiasz mu prosty ruch albo sam podajesz następny termin."
+   },
+   {
+    "ctx": "Rozmawiasz z partnerką o weekendzie. Mówi to pół żartem, pół serio.",
     "said": "Ty nigdy niczego nie planujesz, zawsze ja.",
     "better": [
      "Coś w tym jest. Sobota jest moja: Ty nic nie robisz, o osiemnastej bądź gotowa.",
@@ -871,7 +709,43 @@ const DATA = {
     "why": "Nie spierasz się o słowo „nigdy”, bo to nie o statystykę chodzi. Bierzesz jeden konkretny termin na siebie i zarzut znika szybciej niż po jakimkolwiek tłumaczeniu."
    },
    {
-    "ctx": "Jedziecie na weekend, zjechałeś ze złego zjazdu. Ona się śmieje.",
+    "ctx": "Pochwaliłeś sąsiadkę za ogród.",
+    "said": "E tam, pan to pewnie każdemu tak mówi.",
+    "better": [
+     "Każdemu, komu w lipcu kwitną trzy odmiany róż naraz. Czyli na razie tylko pani.",
+     "Gdybym mówił każdemu, miałbym lepiej przećwiczone. Te róże naprawdę robią wrażenie."
+    ],
+    "why": "Na niedowierzanie najlepiej odpowiedzieć szczegółem, bo dowodzi, że komplement był o niej. Zapewnianie „ależ skąd” brzmiałoby słabiej."
+   },
+   {
+    "ctx": "Kolacja u znajomych, przy stole kilka nowych osób. Gospodyni zwraca się do Ciebie.",
+    "said": "Opowiedz o sobie coś, czego jeszcze nie wiemy.",
+    "better": [
+     "Robię żurek na własnym zakwasie i przegrywam w każdą planszówkę. Kto następny?",
+     "Pojechałem kiedyś przez pół Polski na koncert i pomyliłem daty. Teraz ktoś z Was, tylko coś równie kompromitującego."
+    ],
+    "why": "Dajesz krótki, konkretny obraz zamiast życiorysu i od razu oddajesz głos. Odrobina autoironii rozluźnia cały stół."
+   },
+   {
+    "ctx": "Wesele znajomych. Posadzono Cię obok nieznajomego mężczyzny, który odzywa się pierwszy.",
+    "said": "Niech zgadnę, Ty też nikogo tu nie znasz?",
+    "better": [
+     "Znam pana młodego i od minuty Ciebie. Paweł.",
+     "Zgadłeś. To jest nas dwóch, zawsze raźniej. Skąd znasz młodych?"
+    ],
+    "why": "Podchwytujesz jego ton i od razu się przedstawiasz. Po takim początku macie temat na pierwsze pół godziny."
+   },
+   {
+    "ctx": "Impreza u znajomych. Proponujesz koledze drinka.",
+    "said": "Dzięki, nie piję.",
+    "better": [
+     "Jasne. Mam też tonik z cytryną i dobrą kawę, co wolisz?",
+     "W porządku. To nalewam Ci wody i wracamy do rozmowy."
+    ],
+    "why": "Przyjmujesz odmowę bez pytania o powód i bez namawiania. Kolega nie musi się tłumaczyć, a rozmowa toczy się dalej."
+   },
+   {
+    "ctx": "Jedziecie z partnerką na weekend, zjechałeś ze złego zjazdu. Ona się śmieje.",
     "said": "Przyznaj, że zgubiliśmy się przez Ciebie.",
     "better": [
      "Przyznaję. Ale dzięki mnie widziałaś trzy wsie, których nie ma w żadnym przewodniku.",
@@ -880,7 +754,43 @@ const DATA = {
     "why": "W przekomarzaniu wygrywa ten, kto przyznaje się pierwszy. Bierzesz winę lekko i dokładasz coś od siebie, zamiast szukać winnego w nawigacji."
    },
    {
-    "ctx": "Wraca do domu i staje przed Tobą z wyczekującym uśmiechem.",
+    "ctx": "Zapytałeś kelnera, co poleca.",
+    "said": "Zależy. Na ile odważnie chce pan dziś zjeść?",
+    "better": [
+     "Proszę mnie zaskoczyć.",
+     "Na tyle, żeby było co wspominać. Proszę wybrać za mnie."
+    ],
+    "why": "Krótka odpowiedź pokazuje, że podejmujesz grę. Im dłużej byś się zastanawiał na głos, tym mniej zostałoby z żartu."
+   },
+   {
+    "ctx": "Poprosiłeś sąsiada, żeby pożyczył Ci przyczepkę na weekend.",
+    "said": "Wolę nie, nie pożyczam jej nikomu.",
+    "better": [
+     "Jasne, rozumiem. Dzięki za jasną odpowiedź.",
+     "W porządku. Wiesz może, gdzie w okolicy da się taką wynająć?"
+    ],
+    "why": "To jasne „nie”, więc przyjmujesz je bez targowania się i bez urazy. Dobre sąsiedztwo jest warte więcej niż jedna przyczepka."
+   },
+   {
+    "ctx": "Wernisaż. Zagadnąłeś stojącą obok kobietę o obraz, na który oboje patrzycie.",
+    "said": "Pan tak zawsze zagaduje obcych ludzi?",
+    "better": [
+     "Tylko wtedy, gdy czegoś nie rozumiem, a ktoś wygląda, jakby rozumiał. Co pani w nim widzi?",
+     "Rzadko. Zwykle stoję z boku i wychodzę z wystawy z tymi samymi pytaniami, z którymi przyszedłem."
+    ],
+    "why": "Odpowiadasz szczerze i bez tłumaczenia się, a pytanie wraca do obrazu. Jeśli rozmówczyni odpowie krótko, dziękujesz i idziesz dalej."
+   },
+   {
+    "ctx": "Impreza u znajomych. Stoicie w kuchni z kieliszkami i ktoś nowo poznany pyta.",
+    "said": "A Ty czym się zajmujesz?",
+    "better": [
+     "Jeżdżę po firmach i sprawdzam, czemu sprzedaż wisi na jednym człowieku. Brzmi nudno, a bywa jak kryminał. A Ty?",
+     "Pomagam firmom poukładać sprzedaż. Ale dziś mam wolne, więc powiedz lepiej, skąd znasz gospodarzy."
+    ],
+    "why": "Jedno obrazowe zdanie zamiast nazwy stanowiska i pytanie zwrotne. Rozmowa nie zamienia się w prezentację firmy."
+   },
+   {
+    "ctx": "Partnerka wraca do domu i staje przed Tobą z wyczekującym uśmiechem.",
     "said": "Nie zauważyłeś niczego nowego?",
     "better": [
      "Widzę, że coś się zmieniło, i nie umiem nazwać co. Podpowiedz, zanim strzelę źle.",
@@ -889,7 +799,43 @@ const DATA = {
     "why": "Uczciwe „nie wiem, ale patrzę” jest lepsze niż udawany zachwyt nad czymś, czego nie widzisz. Zatrzymujesz się i naprawdę jej się przyglądasz, a o to w tym pytaniu chodzi."
    },
    {
-    "ctx": "Piątek wieczorem. Zaproponowałeś wyjście do kina.",
+    "ctx": "Zbierasz w bloku podpisy pod wnioskiem o próg zwalniający. Otwiera nowa sąsiadka.",
+    "said": "Nie podpisuję niczego na szybko.",
+    "better": [
+     "Rozsądnie. Zostawię pani treść i zajrzę jutro po odpowiedź.",
+     "Szanuję to. Mogę w dwóch zdaniach powiedzieć, o co chodzi, a decyzja należy do pani."
+    ],
+    "why": "Przyznajesz jej rację, zamiast przekonywać w progu. Dajesz czas i informację, a to zwykle działa lepiej niż nacisk."
+   },
+   {
+    "ctx": "Zaproponowałeś koledze, że zapłacisz za jego obiad.",
+    "said": "A co to, masz do mnie jakiś interes?",
+    "better": [
+     "Tym razem nie. Po prostu ostatnio płaciłeś Ty.",
+     "Trochę tak: chcę, żebyś następnym razem wybrał równie dobre miejsce."
+    ],
+    "why": "Odpowiadasz na żart żartem albo prostym faktem. Nie tłumaczysz się z gestu, więc nie robi się z niego temat."
+   },
+   {
+    "ctx": "Spotkanie z kolegą, z którym nie widziałeś się od lat. Siedzicie od kwadransa.",
+    "said": "Szczerze mówiąc, prawie odwołałem.",
+    "better": [
+     "Cieszę się, że jednak przyszedłeś. Co przeważyło?",
+     "Ja też miałem chwilę zawahania przed wejściem. Skoro już jesteśmy, zamówmy coś dobrego."
+    ],
+    "why": "Nie obrażasz się na szczerość, tylko ją doceniasz. Pytanie albo własne przyznanie się zdejmują napięcie z obu stron."
+   },
+   {
+    "ctx": "Rodzinny obiad. Ciocia pyta z troską, bez złośliwości.",
+    "said": "A Wy kiedy wreszcie weźmiecie ślub?",
+    "better": [
+     "Kiedy oboje uznamy, że chcemy. Dowiesz się pierwsza, ciociu.",
+     "Dobrze nam tak, jak jest. A zaproszenie, jeśli będzie, przyniosę osobiście."
+    ],
+    "why": "Odpowiadasz ciepło i krótko, bez tłumaczenia się z własnych decyzji. Ciocia dostaje odpowiedź, a temat się zamyka."
+   },
+   {
+    "ctx": "Piątek wieczorem. Zaproponowałeś partnerce wyjście do kina.",
     "said": "Nie dziś, jestem padnięta.",
     "better": [
      "Jasne. To zostajemy, ja robię kolację, Ty wybierasz film.",
@@ -898,13 +844,85 @@ const DATA = {
     "why": "W związku „nie” też jest odpowiedzią, a nie początkiem negocjacji. Zmieniasz plan bez westchnienia i pokazujesz, że Twoja propozycja była dla niej, a nie dla samego wyjścia."
    },
    {
-    "ctx": "Leżycie wieczorem, ona pyta z uśmiechem, ale patrzy uważnie.",
+    "ctx": "Na ulicy spotykasz dawnego znajomego. Odpowiada uprzejmie, ale krótko.",
+    "said": "Sorry, trochę się spieszę.",
+    "better": [
+     "Jasne, nie zatrzymuję. Dobrze Cię było zobaczyć.",
+     "Leć. Odezwę się w tygodniu i umówimy się na spokojnie."
+    ],
+    "why": "Bierzesz jego słowa dosłownie i nie przedłużasz. Jeśli zależy Ci na kontakcie, zapowiadasz, że to Ty się odezwiesz."
+   },
+   {
+    "ctx": "Spóźniłeś się dziesięć minut na spotkanie z przyjacielem. Wita Cię z uniesioną brwią.",
+    "said": "Już myślałem, że mnie wystawiłeś.",
+    "better": [
+     "Przepraszam, źle policzyłem dojazd. Co pijesz? Pierwsze zamówienie biorę na siebie.",
+     "Masz prawo być zły, dziesięć minut to dużo. Przepraszam, to moja wina."
+    ],
+    "why": "Tu ktoś realnie czekał, więc potrzebne są zwykłe przeprosiny bez wykrętów. Jedno zdanie o przyczynie i gest wystarczą."
+   },
+   {
+    "ctx": "Koniec kolacji z kolegą. Kelner przynosi rachunek, sięgasz po portfel.",
+    "said": "Podzielmy się rachunkiem.",
+    "better": [
+     "Dziś zapraszam ja, bo to ja Cię tu wyciągnąłem. Jeśli wolisz po połowie, nie będę się spierał.",
+     "Dobrze, dzielimy. Następnym razem Ty wybierasz miejsce."
+    ],
+    "why": "Mówisz, co proponujesz, i szanujesz jego zdanie. Przepychanka o rachunek psuje końcówkę dobrego wieczoru."
+   },
+   {
+    "ctx": "Opowiadasz teściowi o planowanym remoncie łazienki.",
+    "said": "Ja bym to zrobił zupełnie inaczej.",
+    "better": [
+     "Chętnie posłucham. Co byś zmienił w pierwszej kolejności?",
+     "Możliwe. Powiedz, gdzie widzisz największe ryzyko, zanim zamówię materiały."
+    ],
+    "why": "Zamiast bronić planu, pytasz o konkret. Albo dostajesz dobrą radę, albo okazuje się, że za uwagą niewiele stoi, i to bez spięcia."
+   },
+   {
+    "ctx": "Leżycie wieczorem z partnerką. Ona pyta z uśmiechem, ale patrzy uważnie.",
     "said": "Kochasz mnie jeszcze, czy to już przyzwyczajenie?",
     "better": [
      "Kocham. I lubię, a po tylu latach to wcale nie jest oczywiste.",
      "Kocham. Przyzwyczaiłem się tylko do tego, że zabierasz mi kołdrę."
     ],
     "why": "Najpierw pada jasna odpowiedź, dopiero potem żart. Odwrotna kolejność zabrzmiałaby jak unik, a w tym pytaniu jest trochę prawdziwej ciekawości."
+   },
+   {
+    "ctx": "Dawny znajomy odzywa się po latach na Messengerze. To cała wiadomość.",
+    "said": "Hej, co tam?",
+    "better": [
+     "Hej. W skrócie: dalej Poznań, własna firma, mniej włosów. A u Ciebie co się zmieniło?",
+     "Hej, miło Cię widzieć. Co Cię do mnie sprowadza po tylu latach?"
+    ],
+    "why": "Na puste otwarcie odpowiadasz treścią albo pytaniem wprost o powód. Dzięki temu rozmowa nie utknie na wymianie „co tam” i „po staremu”."
+   },
+   {
+    "ctx": "Spacer z przyjacielem. Od minuty idziecie w ciszy.",
+    "said": "Zamilkłeś. O czym myślisz?",
+    "better": [
+     "O rozmowie z ojcem, którą odkładam od miesiąca. Mogę Ci o niej opowiedzieć?",
+     "Że rzadko mam z kim tak pochodzić bez gadania. Dobrze mi to robi."
+    ],
+    "why": "Odpowiadasz szczerze, zamiast zbyć pytanie słowem „nic”. Przyjaciel dostaje sygnał, że może zapytać o więcej."
+   },
+   {
+    "ctx": "Kolacja u znajomych. Właśnie powiedziałeś, że pracujesz w sprzedaży.",
+    "said": "Handlowiec? To pewnie każdemu umiesz wszystko wcisnąć.",
+    "better": [
+     "Dobry handlowiec głównie słucha. Wciskanie zostawiam tym od garnków na pokazach.",
+     "Dlatego dziś niczego nie sprzedaję. Najwyżej namówię Cię na deser."
+    ],
+    "why": "Nie obrażasz się na stereotyp i nie wygłaszasz wykładu o zawodzie. Jedno lekkie zdanie pokazuje, jak jest naprawdę."
+   },
+   {
+    "ctx": "Dzwoni mama. Zaczyna od wyrzutu.",
+    "said": "Do matki to już w ogóle nie dzwonisz.",
+    "better": [
+     "Masz rację, za rzadko. Od dziś dzwonię w każdą niedzielę o 18.",
+     "Fakt, zaniedbałem to. Opowiedz, co u Ciebie, mam teraz pół godziny tylko dla Ciebie."
+    ],
+    "why": "Za wyrzutem stoi tęsknota, więc tłumaczenie się brakiem czasu niczego nie załatwia. Przyznajesz rację i od razu dajesz konkret."
    }
   ]
  },

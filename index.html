@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Celna komunikacja</title>
-<meta name="claude:search" content="Celna komunikacja to codzienny trening komunikacji po polsku w dwóch trybach: flirt i biznes. Trzy krótkie ćwiczenia na rundę z bazy 200 scenariuszy: zamiana wytartej frazy, konkretny komplement i riposta, z wzorcowymi odpowiedziami i oceną Claude. Są też zakładki do rozpisania własnej sytuacji, lista zasad i ustawienia. Ciemnozielony interfejs z licznikiem dziewięciu minut i siatką 28 dni.">
+<meta name="claude:search" content="Celna komunikacja to codzienny trening komunikacji po polsku w dwóch trybach: na co dzień (rodzina, znajomi, sąsiedzi, nowo poznani ludzie) i biznes. Trzy krótkie ćwiczenia na rundę z bazy ponad 200 scenariuszy: zamiana wytartej frazy, konkret zamiast ogólnika i riposta, z wzorcowymi odpowiedziami i oceną Claude. Są też zakładki do rozpisania własnej sytuacji, lista zasad i ustawienia. Ciemnozielony interfejs z licznikiem dziewięciu minut i siatką 28 dni.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0f211a">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -34,7 +34,7 @@
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html,body{margin:0}
+html,body{margin:0;overflow-x:clip}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .wrap{max-width:680px;margin:0 auto;padding:20px 16px 64px;display:flex;flex-direction:column;gap:20px}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -48,8 +48,8 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;
 .seg button{border:0;background:none;padding:7px 16px;border-radius:999px;font-weight:600;font-size:14px;color:var(--muted)}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 
-nav{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow-x:auto}
-nav a{padding:10px 9px;white-space:nowrap;font-weight:600;font-size:15px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+nav{display:flex;justify-content:space-between;gap:2px;border-bottom:1px solid var(--line)}
+nav a{padding:10px 4px;white-space:nowrap;font-weight:600;font-size:15px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
 nav a[aria-current="page"]{color:var(--ink);border-color:var(--accent)}
 
 .meter{display:flex;align-items:center;gap:14px}
@@ -103,7 +103,8 @@ textarea::placeholder{color:var(--muted);opacity:.7}
 .rule p{margin:0;grid-column:2;color:var(--muted);max-width:62ch}
 .rule p em{font-family:var(--f-said);font-size:19px;color:var(--ink)}
 .note{font-size:14px;color:var(--muted);border-left:2px solid var(--brass);padding-left:12px;margin:0;max-width:62ch}
-@media (max-width:420px){.mark{font-size:28px}.said{font-size:27px}.card{padding:18px 16px}}
+@media (max-width:350px){nav a{font-size:12.5px!important}}
+@media (max-width:420px){nav a{font-size:14px;padding:10px 2px}.mark{font-size:28px}.said{font-size:27px}.card{padding:18px 16px}}
 @media (prefers-reduced-motion:no-preference){.reveal,.fb{animation:in .25s ease-out}@keyframes in{from{transform:translateY(6px);opacity:.4}}}
 </style>
 </head>
@@ -112,7 +113,7 @@ textarea::placeholder{color:var(--muted);opacity:.7}
   <header>
     <h1 class="mark">Celna komunikacja<b>.</b><small>Trening tego, co i jak mówisz. Dziewięć minut dziennie.</small></h1>
     <div class="seg" role="group" aria-label="Tryb">
-      <button id="mode-flirt" data-mode="flirt">Flirt</button>
+      <button id="mode-codzien" data-mode="codzien">Na co dzień</button>
       <button id="mode-biznes" data-mode="biznes">Biznes</button>
     </div>
   </header>
@@ -134,21 +135,25 @@ const KINDS = {
   riposta: {label:"Riposta", ask:"Twoja odpowiedź", who:"Słyszysz:"}
 };
 const RULES = [
- ["Ogólnik znika, konkret zostaje","Z pierwszego filmu: <em>„im bardziej ogólny komplement, tym szybciej o Tobie zapomnę”</em>. Powiedz, co zauważyłeś i jaki to dało efekt. Działa tak samo przy randce, pochwale dla handlowca i komentarzu na LinkedIn."],
+ ["Ogólnik znika, konkret zostaje","Z pierwszego filmu: <em>„im bardziej ogólny komplement, tym szybciej o Tobie zapomnę”</em>. Powiedz, co zauważyłeś i jaki to dało efekt. Działa tak samo przy kolacji ze znajomymi, pochwale dla handlowca i komentarzu na LinkedIn."],
  ["Małe odpowiedzi ustawiają pozycję","To, co mówisz po „dziękuję” albo po spóźnieniu, ludzie słyszą jako informację o tym, jak sam siebie wyceniasz. „Nie ma za co” umniejsza, <em>„zawsze”</em> albo <em>„cała przyjemność po mojej stronie”</em> przyjmuje."],
- ["Dziękuj zamiast przepraszać, gdy nikt nie ucierpiał","<em>„Dzięki, że poczekałaś”</em> zamiast „sorry za spóźnienie”. Pamiętaj jednak, że gdy komuś realnie zaszkodziłeś, potrzebne są zwykłe przeprosiny bez sztuczek."],
- ["Przyjmij zaczepkę i oddaj pytaniem","Z drugiego filmu: ona żartuje z jego zamówienia, on nie tłumaczy się, tylko pyta <em>„a co byś poleciła?”</em>. W biznesie to samo robisz po „za drogo”: <em>„w porównaniu z czym?”</em>."],
+ ["Dziękuj zamiast przepraszać, gdy nikt nie ucierpiał","<em>„Dzięki, że poczekałeś”</em> zamiast „sorry za spóźnienie”. Pamiętaj jednak, że gdy komuś realnie zaszkodziłeś, potrzebne są zwykłe przeprosiny bez sztuczek."],
+ ["Przyjmij zaczepkę i oddaj pytaniem","Z drugiego filmu: ktoś żartuje z Twojego zamówienia, a Ty się nie tłumaczysz, tylko pytasz <em>„a co byś polecił?”</em>. W biznesie to samo robisz po „za drogo”: <em>„w porównaniu z czym?”</em>."],
  ["Nazwij następny krok","<em>„To naprawmy to”</em>, <em>„w czwartek o 19”</em>, <em>„która część wymaga doprecyzowania?”</em>. Pewność słychać w tym, że proponujesz konkret, a decyzję zostawiasz drugiej stronie."],
  ["Krótko","<em>„Zaskocz mnie.”</em> Im dłużej się tłumaczysz, tym mniej pewnie brzmisz. Jedno zdanie, potem cisza albo pytanie."],
- ["Lekkość kończy się tam, gdzie zaczyna się nacisk","Tego w filmach nie ma, a jest najważniejsze. Krótkie odpowiedzi, odwrócony wzrok, „jestem z koleżankami” czy „mamy już dostawcę” to często grzeczne „nie”. Wycofaj się z klasą. Żadna fraza nie zastąpi uważności na drugą osobę."]
+ ["Lekkość kończy się tam, gdzie zaczyna się nacisk","Tego w filmach nie ma, a jest najważniejsze. Krótkie odpowiedzi, odwrócony wzrok, „muszę już lecieć” czy „mamy już dostawcę” to często grzeczne „nie”. Wycofaj się z klasą. Żadna fraza nie zastąpi uważności na drugą osobę."]
 ];
 
 /* ---------- Stan ---------- */
 const LS = "dziewiec-minut.v1";
 const ORDER = ["fraza","konkret","riposta"];
 const today = () => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
-let store = {days:{}, ptr:{}, mode:"flirt"};
+let store = {days:{}, ptr:{}, mode:"codzien"};
 try { Object.assign(store, JSON.parse(localStorage.getItem(LS) || "{}")); } catch(e){}
+/* Zapis sprzed zmiany nazwy trybu: stary klucz trybu i wskaźniki bazy przechodzą na "codzien". */
+const OLD_MODE = "fl" + "irt";
+if(!DATA[store.mode]) store.mode = "codzien";
+for(const k of ["fraza","konkret","riposta"]){ const o = OLD_MODE + "." + k; if(o in store.ptr){ if(!(("codzien." + k) in store.ptr)) store.ptr["codzien." + k] = store.ptr[o]; delete store.ptr[o]; } }
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(store)); } catch(e){} };
 
 let S = { mode:store.mode, tab:"trening", step:0, picks:null, answers:["","",""], revealed:[false,false,false], fb:["","",""], left:540, running:false, finished:false,
@@ -211,13 +216,13 @@ function viewTraining(){
 }
 function viewSit(){
   return `<section class="card sit"><h2>Rozpisz prawdziwą sytuację</h2>
-    <p class="ctx">Wklej wiadomość, na którą nie wiesz, co odpisać, albo opisz rozmowę, która Cię czeka. Dostaniesz trzy wersje odpowiedzi w trybie <b>${S.mode === "flirt" ? "flirt" : "biznes"}</b> i krótkie wyjaśnienie, czym się różnią.</p>
+    <p class="ctx">Wklej wiadomość, na którą nie wiesz, co odpisać, albo opisz rozmowę, która Cię czeka. Dostaniesz trzy wersje odpowiedzi w trybie <b>${S.mode === "codzien" ? "na co dzień" : "biznes"}</b> i krótkie wyjaśnienie, czym się różnią.</p>
     <div><label for="sit-ctx">Kto to jest i co się dzieje</label>
-      <textarea class="plain" id="sit-ctx" placeholder="${S.mode === "flirt" ? "Np. druga randka w sobotę, piszemy od tygodnia, ona odpisuje krótko, ale zawsze." : "Np. prezes software house'u, 40 osób, po discovery wysłałem ofertę i od 9 dni cisza."}">${esc(S.sit.ctx)}</textarea></div>
+      <textarea class="plain" id="sit-ctx" placeholder="${S.mode === "codzien" ? "Np. przyjaciel trzeci raz z rzędu odwołał spotkanie i nie wiem, czy coś się stało." : "Np. prezes software house'u, 40 osób, po discovery wysłałem ofertę i od 9 dni cisza."}">${esc(S.sit.ctx)}</textarea></div>
     <div><label for="sit-said">Co napisała albo powiedziała druga osoba (jeśli coś)</label>
       <textarea class="plain" id="sit-said" placeholder="Wklej dosłownie">${esc(S.sit.said)}</textarea></div>
     <div><label for="sit-goal">Co chcesz osiągnąć</label>
-      <textarea class="plain" id="sit-goal" style="min-height:56px" placeholder="${S.mode === "flirt" ? "Np. zaprosić ją na kolację bez nadęcia." : "Np. dowiedzieć się, czy temat żyje, bez dopytywania o ofertę."}">${esc(S.sit.goal)}</textarea></div>
+      <textarea class="plain" id="sit-goal" style="min-height:56px" placeholder="${S.mode === "codzien" ? "Np. zapytać wprost, co się dzieje, bez robienia wyrzutów." : "Np. dowiedzieć się, czy temat żyje, bez dopytywania o ofertę."}">${esc(S.sit.goal)}</textarea></div>
     <div class="row"><button class="btn primary ai-only" data-act="sit" id="sitbtn">Zaproponuj trzy odpowiedzi</button></div>
     <p class="no-ai">Ta zakładka potrzebuje połączenia z Claude. Dodaj swój klucz API w <a href="#ustawienia">Ustawieniach</a>, a przycisk się pojawi.</p>
     <div class="fb" id="sitout" ${S.sit.out ? "" : "hidden"}><h3>Propozycje</h3><p id="sittext">${esc(S.sit.out)}</p></div>
@@ -246,7 +251,7 @@ function viewSettings(){
   return `<section class="set"><h2>Ustawienia</h2>
     <div class="card"><h3>Połączenie z Claude</h3>${conn}</div>
     <div class="card"><h3>Baza scenariuszy</h3>
-      <p class="ctx">${n("flirt") + n("biznes")} scenariuszy zapisanych w aplikacji: ${n("flirt")} w trybie flirt i ${n("biznes")} w trybie biznes. Działają bez internetu i przewijają się po kolei, więc powtórka przychodzi dopiero po przejściu całej bazy.</p></div>
+      <p class="ctx">${n("codzien") + n("biznes")} scenariuszy zapisanych w aplikacji: ${n("codzien")} w trybie na co dzień i ${n("biznes")} w trybie biznes. Działają bez internetu i przewijają się po kolei, więc powtórka przychodzi dopiero po przejściu całej bazy.</p></div>
     <div class="card"><h3>Postęp</h3>
       <p class="ctx">Zaliczone dni: ${Object.keys(store.days).length}. Postęp zapisuje się tylko na tym urządzeniu.</p>
       <div class="row"><button class="btn" data-act="reset">${resetArmed ? "Potwierdź: wyzeruj postęp" : "Wyzeruj postęp"}</button></div></div>
@@ -318,12 +323,12 @@ function judge(){
   if(!ans){ $("fb").hidden = false; fbtext.textContent = "Najpierw wpisz swoją wersję, wtedy będzie co oceniać."; return; }
   const k = ORDER[S.step], item = DATA[S.mode][k][S.picks[S.step]], i = S.step;
   const task = k === "fraza" ? "zastąpić wytartą frazę czymś, co ma wagę" : k === "konkret" ? "zastąpić ogólnik konkretną obserwacją" : "odpowiedzieć na to, co usłyszał";
-  ask(`Jesteś trenerem komunikacji. Oceniasz jedną odpowiedź w ćwiczeniu. Tryb: ${S.mode === "flirt" ? "flirt, rozmowa mężczyzny z kobietą" : "komunikacja biznesowa konsultanta sprzedaży z klientami i zespołem"}.
+  ask(`Jesteś trenerem komunikacji. Oceniasz jedną odpowiedź w ćwiczeniu. Tryb: ${S.mode === "codzien" ? "rozmowy prywatne i towarzyskie mężczyzny: z partnerką, rodziną, przyjaciółmi, znajomymi, sąsiadami i nowo poznanymi ludźmi" : "komunikacja biznesowa konsultanta sprzedaży z klientami i zespołem"}.
 Zadanie: ${task}.
 Sytuacja: ${item.ctx}
 ${k === "riposta" ? "Druga osoba mówi" : "Słaba wersja"}: „${item.said}”
 Odpowiedź do oceny: „${ans}”
-Kryteria: konkret zamiast ogólnika, zwięzłość, pewność bez arogancji, lekkość bez złośliwości, nazwany następny krok tam, gdzie pasuje. ${S.mode === "flirt" ? "We flircie liczy się szacunek: żadnego nacisku, manipulacji ani umniejszania drugiej osobie. Jeśli odpowiedź idzie w tę stronę, powiedz to wprost." : "W biznesie odpowiedź ma brzmieć partnersko, nie służalczo i nie agresywnie."}
+Kryteria: konkret zamiast ogólnika, zwięzłość, pewność bez arogancji, lekkość bez złośliwości, nazwany następny krok tam, gdzie pasuje. ${S.mode === "codzien" ? "W rozmowach prywatnych liczy się szacunek i uważność na drugą osobę: żadnego nacisku, manipulacji ani umniejszania. Jeśli odpowiedź idzie w tę stronę, powiedz to wprost." : "W biznesie odpowiedź ma brzmieć partnersko, nie służalczo i nie agresywnie."}
 Bądź szczery, nie chwal na wyrost. ${STYLE}
 Format, dokładnie trzy krótkie akapity oddzielone pustą linią:
 Ocena: X/5 i jedno zdanie uzasadnienia.
@@ -333,11 +338,11 @@ Mocniej: jedna poprawiona wersja tej konkretnej odpowiedzi, w cudzysłowie, zach
 function situation(){
   const out = $("sittext");
   if(!S.sit.ctx.trim() && !S.sit.said.trim()){ $("sitout").hidden = false; out.textContent = "Opisz sytuację albo wklej wiadomość, na którą chcesz odpowiedzieć."; return; }
-  ask(`Pomagasz przygotować odpowiedź w prawdziwej sytuacji. Tryb: ${S.mode === "flirt" ? "flirt, mężczyzna pisze lub mówi do kobiety" : "biznes, konsultant sprzedaży pracujący z właścicielami i szefami sprzedaży w małych i średnich firmach"}.
+  ask(`Pomagasz przygotować odpowiedź w prawdziwej sytuacji. Tryb: ${S.mode === "codzien" ? "życie prywatne i towarzyskie, mężczyzna pisze lub mówi do kogoś z rodziny, partnerki, przyjaciela, znajomego, sąsiada albo nowo poznanej osoby" : "biznes, konsultant sprzedaży pracujący z właścicielami i szefami sprzedaży w małych i średnich firmach"}.
 Kontekst: ${S.sit.ctx || "brak"}
 Co powiedziała lub napisała druga osoba: ${S.sit.said || "nic, to on zaczyna"}
 Cel: ${S.sit.goal || "nie podano"}
-Zasady: konkret zamiast ogólnika, krótko, pewnie i bez asekuracji, z nazwanym następnym krokiem, jeśli pasuje do celu. ${S.mode === "flirt" ? "Z szacunkiem: bez nacisku, manipulacji, zagrywek na wzbudzanie niepewności. Jeśli z opisu wynika, że druga osoba nie jest zainteresowana, powiedz to wprost i zaproponuj, jak wycofać się z klasą." : "Partnersko, bez korpomowy i bez języka marketingowego. Jeśli cel jest nierealny na tym etapie, powiedz to wprost."}
+Zasady: konkret zamiast ogólnika, krótko, pewnie i bez asekuracji, z nazwanym następnym krokiem, jeśli pasuje do celu. ${S.mode === "codzien" ? "Z szacunkiem: bez nacisku, manipulacji i wzbudzania poczucia winy. Jeśli z opisu wynika, że druga osoba mówi grzeczne nie, powiedz to wprost i zaproponuj, jak przyjąć to z klasą." : "Partnersko, bez korpomowy i bez języka marketingowego. Jeśli cel jest nierealny na tym etapie, powiedz to wprost."}
 ${STYLE}
 Format: najpierw jedno zdanie o tym, jak czytasz sytuację. Potem trzy wersje odpowiedzi, każda w osobnym akapicie, zaczynająca się od etykiety: Bezpiecznie, Odważniej, Najkrócej. Każda wersja w cudzysłowie i po niej jedno zdanie, kiedy jej użyć.`, out, t => { S.sit.out = t; });
 }
@@ -383,7 +388,7 @@ function route(){ const h = location.hash.slice(1); S.tab = ["trening","sytuacja
 addEventListener("hashchange", route);
 
 function start(d){
-  if(d && d.S){ Object.assign(S, d.S); S.running = false; }
+  if(d && d.S){ Object.assign(S, d.S); S.running = false; if(!DATA[S.mode]){ S.mode = "codzien"; S.picks = null; } }
   route();
   if(window.claude && claude.use) claude.use("sample").then(s => { if(s){ sample = s; refreshAi(); } }).catch(() => {});
   refreshAi();
